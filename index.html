@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Forest Craft | Indian Heritage Craftsmanship</title>
-<meta name="description" content="Forest Craft is an Indian heritage craftsmanship brand founded in 2018, offering artisan-made shawls, stoles, scarves, dupattas, brass idols, marquetry art wooden frames and Indian-theme jute bags.">
+<meta name="description" content="Forest Craft is an Indian heritage craftsmanship brand founded in 2018, offering shawls and stoles, brass and decorative metalware, copperware, marquetry art, illustrated jute bags and travel neck pillows.">
 <meta name="robots" content="index, follow">
 <meta property="og:title" content="Forest Craft | Indian Heritage Craftsmanship">
 <meta property="og:description" content="Where Indian craftsmanship meets contemporary design. Discover Forest Craft shawls, stoles, scarves, dupattas and Indian craft.">
@@ -2555,7 +2555,7 @@ const FC5_ASSETS = {
       <div class="fc-route-heading">
         <div class="eyebrow">SHOP INDIAN CRAFTSMANSHIP</div>
         <h1>Crafted pieces for contemporary life.</h1>
-        <p>Explore Forest Craft's collection of Indian artisan-made shawls, stoles, scarves, dupattas, brass idols and sculptures, marquetry art wooden frames and Indian-theme jute bags.</p>
+        <p>Explore shawls and stoles alongside brass and decorative metalware, copperware, marquetry art, jute bags and travel neck pillows.</p>
       </div>
       <div class="fc-category-grid" id="fcShopCategories"></div>
       <button class="fc-glass-back fc-shop-category-back" id="fcShopCategoryBack" type="button" onclick="showShopCategories()">← <span>All categories</span></button>
@@ -2626,7 +2626,7 @@ const FC5_ASSETS = {
       <div class="fc-about-grid">
         <article><span>01</span><h3>The Beginning</h3><p>Forest Craft began in 2018 at Bengaluru International Airport with a counter operating under IRHPL. The initial collection centred on stoles and brass idols.</p></article>
         <article><span>02</span><h3>The Vision</h3><p>Founder Balachander wanted to create a bridge between India's rich craftsmanship and the modern customer — bringing traditional artistry into contemporary life without losing its cultural character.</p></article>
-        <article><span>03</span><h3>The Collection</h3><p>Shawls and stoles remain at the heart of Forest Craft, complemented by scarves, dupattas, brass idols and sculptures, handcrafted marquetry art wooden frames, and Indian-theme jute bags.</p></article>
+        <article><span>03</span><h3>The Collection</h3><p>Shawls and stoles remain at the heart of Forest Craft, complemented by scarves, dupattas, brass and decorative metalware, copperware, handcrafted marquetry art wooden frames, illustrated jute bags and travel neck pillows.</p></article>
         <article><span>04</span><h3>The Future</h3><p>Forest Craft's long-term ambition is to build an Indian luxury brand known for craftsmanship, quality, heritage, design, experience and service.</p></article>
       </div>
       <div class="fc-about-founder">
@@ -2684,7 +2684,7 @@ const FC5_ASSETS = {
       <div class="eyebrow">THE FOREST CRAFT STORY</div>
       <h2>A bridge between Indian craftsmanship and the modern customer.</h2>
       <p>Forest Craft was created with a simple belief: India's rich craftsmanship deserves to be experienced, appreciated and carried forward in contemporary life.</p>
-      <p>At the heart of the collection are shawls and stoles, joined by scarves, dupattas, brass idols and sculptures, handcrafted marquetry art wooden frames, and Indian-theme jute bags.</p>
+      <p>At the heart of the collection are shawls and stoles, joined by scarves, dupattas, brass and decorative metalware, copperware, handcrafted marquetry art wooden frames, illustrated jute bags and travel neck pillows.</p>
       <a class="fc-home-mini-link" href="#about" data-route="about">Read Our Story →</a>
     </div>
     <div class="fc-home-stat">
@@ -2821,7 +2821,7 @@ const FC5_ASSETS = {
     <details><summary>When was Forest Craft founded?</summary><p>Forest Craft was founded in 2018.</p></details>
     <details><summary>Who founded Forest Craft?</summary><p>Forest Craft was founded by Balachander, with Bhoomika B as co-founder.</p></details>
     <details><summary>Where did Forest Craft begin?</summary><p>Forest Craft began in 2018 at Bengaluru International Airport with a counter operating under IRHPL.</p></details>
-    <details><summary>What products does Forest Craft offer?</summary><p>Forest Craft offers shawls, stoles, scarves, dupattas, brass idols and sculptures, marquetry art wooden frames, and Indian-theme jute bags.</p></details>
+    <details><summary>What products does Forest Craft offer?</summary><p>Forest Craft offers shawls, stoles, scarves, dupattas, brass and decorative metalware, copperware and drinkware, marquetry art wooden frames, illustrated jute bags and travel neck pillows.</p></details>
     <details><summary>What materials are used in Forest Craft textiles?</summary><p>Depending on the collection and individual product, Forest Craft textiles include wool, Pashmina, silk, cashmere, rayon, chiffon, cotton and Chanderi.</p></details>
     <details><summary>Does Forest Craft sell internationally?</summary><p>Forest Craft currently serves the Indian market while building an Indian brand with international relevance.</p></details>
   </div>
@@ -2917,7 +2917,7 @@ const FC5_ASSETS = {
   <!-- ========== CART CONFIRMATION MODAL ========== -->
 <div class="modal-overlay" id="cartConfirmOverlay">
   <div class="modal-box cart-confirm-box">
-    <button class="modal-close" id="cartConfirmClose" onclick="closeCartConfirm()">&times;</button>
+    <button class="modal-close" id="cartConfirmClose" type="button" aria-label="Close">&times;</button>
 
     <div class="cart-confirm-content">
       <div class="cart-confirm-icon">♡</div>
@@ -2944,7 +2944,7 @@ const FC5_ASSETS = {
 <!-- ============ QUICKVIEW MODAL ============ -->
 <div class="modal-overlay" id="qvOverlay">
   <div class="modal-box" id="qvBox" style="max-width:960px;">
-    <button class="modal-close" id="qvClose">&times;</button>
+    <button class="modal-close" id="qvClose" type="button" aria-label="Close product details" title="Close">&times;</button>
     <div class="qv-grid" id="qvContent"></div>
   </div>
 </div>
@@ -2952,7 +2952,7 @@ const FC5_ASSETS = {
 <!-- ============ CHECKOUT MODAL ============ -->
 <div class="modal-overlay" id="coOverlay">
   <div class="modal-box" id="coBox" style="max-width:640px;">
-    <button class="modal-close" id="coClose">&times;</button>
+    <button class="modal-close" id="coClose" type="button" aria-label="Close">&times;</button>
     <div class="co-steps" id="coSteps"></div>
     <div class="co-body" id="coBody"></div>
   </div>
@@ -2961,7 +2961,7 @@ const FC5_ASSETS = {
 <!-- ============ AUTH MODAL ============ -->
 <div class="modal-overlay" id="authOverlay">
   <div class="modal-box auth-box" id="authBox">
-    <button class="modal-close" id="authClose">&times;</button>
+    <button class="modal-close" id="authClose" type="button" aria-label="Close">&times;</button>
     <div id="authContent"></div>
   </div>
 </div>
@@ -3017,65 +3017,1410 @@ const IMG = {"brass_balaji": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD
 
 /* ---------- data: categories ---------- */
 const CATEGORIES = [
-  {id:'shawls', name:'Shawls, Stoles & Dupatta', short:'Shawls', hero:IMG.hero_textile,
+  {id:'shawls', name:'Shawls, Stoles & Dupatta', short:'Shawls', hero:'assets/products/shawls/product-01-01.png',
    blurb:"Inspired by the varied cultures and vibrant colors of India, combining traditional design with intricate craftsmanship. The entire production — drawing of yarn, spinning and weaving — is done by hand, following age-old techniques that provide sustainable livelihood for village-based artisans."},
-  {id:'brass', name:'Brass Idols', short:'Brass', hero:IMG.hero_brass,
-   blurb:"Cast and finished by skilled artisans, each idol reflects cultural heritage and devotion. Revered for their beauty and significance, Forest Craft's brass idols add grace to any space as symbols of reverence and spiritual connection."},
-  {id:'copper', name:'Copper Bottles', short:'Copper', hero:IMG.hero_copper,
-   blurb:"Known for their health benefits and traditional significance, Forest Craft copper bottles are handcrafted with care from high-quality copper — connecting daily ritual to centuries-old traditions of holistic wellbeing."},
-  {id:'marquetry', name:'Marquetry Art Wooden Frames', short:'Marquetry', hero:IMG.hero_marquetry,
-   blurb:"A variety of exotic, handpicked, seasoned wood pieces are cut and engraved with a laser beam to compose each picture — preserving natural color, texture and finish. Traditional in subject, modern in presentation."},
-  {id:'jute', name:'Jute Bags', short:'Jute', hero:IMG.hero_jute,
-   blurb:"Woven from natural jute fibres, these durable bags fuse classic technique with modern, illustrative design — a stylish, sustainable accessory choice for the eco-conscious era."},
-  {id:'pillows', name:'Neck Pillows', short:'Pillows', hero:IMG.hero_pillow,
-   blurb:"Memory-foam and fibre-filled travel companions engineered for long trips, office naps or relaxation at home — contoured support in breathable, premium fabric."},
+  {id:'brass', name:'Brass Idols & Decorative Metalware', short:'Brass & Decor', hero:'assets/products/brass/product-01.png',
+   blurb:"Explore devotional figures and decorative metalware, including Ganesha, Vishnu, Krishna and Radha, Buddha, animal figurines and a peacock-form hanging diya. Material and finish details are subject to product verification."},
+  {id:'copper', name:'Copper Bottles & Drinkware', short:'Copperware', hero:'assets/products/copper/product-01.png',
+   blurb:"Discover decorative bottles, bottle-and-tumbler sets, patterned bottle trios and gift presentations. Exact metal composition, capacity and care instructions must be confirmed for each design."},
+  {id:'marquetry', name:'Marquetry Art Wooden Frames', short:'Marquetry', hero:'assets/products/marquetry/product-01.png',
+   blurb:"Explore framed wood-marquetry artworks featuring Indian classical dances, elephants, New Delhi heritage, deities, tiger conservation and the Taj Mahal. Material, wood species and production method require product-level confirmation."},
+  {id:'jute', name:'Jute Bags', short:'Jute', hero:'assets/products/jute/product-01.png',
+   blurb:"Discover illustrated jute tote designs featuring birds, botanicals, jungle wildlife, tulips and folk-art-inspired motifs. Dimensions, lining and fibre specifications are not stated in the visual catalogue."},
+  {id:'pillows', name:'Travel Neck Pillows', short:'Neck Pillows', hero:'assets/products/pillows/product-01.png',
+   blurb:"Explore six travel neck pillow designs in blush, cyan, slate, royal blue, black and grey colour combinations. Fill, fabric composition and ergonomic specifications are not stated in the supplied visual catalogue."},
 ];
 
 /* ---------- data: products (seed / demo — replace via admin in a real build) ---------- */
 let _id = 0;
 const nid = () => 'FC' + String(++_id).padStart(4,'0');
+// Reserve legacy IDs FC0001–FC0005 so existing non-shawl product IDs remain stable.
+const _legacyProductIdReservations = Array.from({length:5}, () => nid());
 const PRODUCTS = [
-  // SHAWLS
-  {id:nid(), cat:'shawls', name:'Kashmiri Peacock Pashmina', price:2450, images:[IMG.hero_textile,IMG.tex_stack], colors:['#8a3b5e','#2c6e77'], material:'Wool-silk blend, hand-embroidered', desc:"Fine wool blends handwoven into a unique weave of traditional Kashmiri patterns, presented in vibrant color.", story:{material:'Fine wool & silk yarn, hand-spun',craft:'Handwoven on a traditional pit loom',tradition:'Rooted in the Kashmiri shawl-weaving renaissance',detail:'Hand-embroidered peacock motif border',finished:'Finished, fringed & hand-checked'}},
-  {id:nid(), cat:'shawls', name:'Butterfly Motif Wool Wrap', price:2200, images:[IMG.tex_model_mustard], colors:['#c99a2e','#8a3b5e'], material:'Pure wool, printed & embroidered', desc:"A beautiful mix of colors and textures from all over India, in an exquisite handcrafted traditional stole.", story:{material:'Pure wool sourced from hill communities',craft:'Traditional block-print then hand-embroidery',tradition:'Pattern language drawn from Indian textile motifs',detail:'Dense butterfly and floral embroidery panel',finished:'Washed, pressed & fringe-finished'}},
-  {id:nid(), cat:'shawls', name:'Red Peacock Border Stole', price:1650, images:[IMG.tex_peacock_red], colors:['#c2404f'], material:'Modal silk', desc:"This modal silk stole is prized for its purity, lustrous sheen and distinctive texture — a panorama of colors and designs from all over India.", story:{material:'Indian modal silk, prized for its sheen',craft:'Hand-loomed with a traditional peacock border',tradition:'Part of the Patterns of India collection',detail:'Dense woven peacock-and-floral border',finished:'Finished with a hand-knotted fringe'}},
-  {id:nid(), cat:'shawls', name:'Elephant Procession Pashmina', price:1950, images:[IMG.tex_elephant_pink], colors:['#e2a9b0'], material:'Modal silk', desc:"A tribute to the hand-woven renaissance movement in India — reminiscent of a bygone era.", story:{material:'Soft modal silk yarn',craft:'Woven elephant-procession border motif',tradition:'Inspired by royal Indian textile processions',detail:'Repeating gold-tone elephant border',finished:'Hand-finished edges, ready to wear'}},
-  {id:nid(), cat:'shawls', name:'Himalayan Wool Shawl', price:2850, images:[IMG.tex_stack,IMG.tex_sheep], colors:['#5c3a2e','#c2404f'], material:'100% Himalayan wool', desc:"Crafted from Himalayan wool, inspired by the weaving traditions of hilly nomadic communities and woven with great skill in centuries-old traditions.", story:{material:'Himalayan wool from migrant shepherd communities',craft:'Woven with centuries-old hill techniques',tradition:'An artistic expression of nomadic shepherd life',detail:'Dense geometric tribal weave pattern',finished:'Fringed, brushed & finished by hand'}},
-
-  // BRASS
-  {id:nid(), cat:'brass', name:'Seated Buddha Brass Idol', price:3200, images:[IMG.brass_buddha,IMG.brass_buddhahead], colors:['#a6772f'], material:'Solid brass, hand-cast', desc:"Forest Craft's brass idols embody tradition and spirituality — crafted by skilled artisans, each reflects cultural heritage and devotion.", story:{material:'Solid brass ingots',craft:'Lost-wax cast by hand',tradition:'Traditional Buddhist iconography',detail:'Hand-finished facial detailing & lotus base',finished:'Polished and antique-toned'}},
-  {id:nid(), cat:'brass', name:'Venkateswara Wall Panel', price:2800, images:[IMG.brass_balaji], colors:['#a6772f'], material:'Solid brass', desc:"A revered devotional form, cast with fine detail and finished by hand — a symbol of grace for any space.", story:{material:'Solid brass sheet & casting',craft:'Relief-cast and hand-chased',tradition:'South Indian temple iconography',detail:'Fine relief ornamentation',finished:'Hand-buffed antique finish'}},
-  {id:nid(), cat:'brass', name:'Dancing Ganesha Idol', price:2450, images:[IMG.hero_brass], colors:['#a6772f'], material:'Solid brass, hand-cast', desc:"Revered for beauty and significance, this idol adds a touch of grace to any space.", story:{material:'Solid brass',craft:'Lost-wax cast by hand',tradition:'Classical dancing-Ganesha form',detail:'Detailed crown and ornament casting',finished:'Hand polished'}},
-  {id:nid(), cat:'brass', name:'Colour-Enamel Ganesha', price:1950, images:[IMG.brass_ganesha_color], colors:['#a6772f','#2c6e77'], material:'Brass with enamel inlay', desc:"A festive, color-inlaid brass Ganesha, seated in blessing pose — devotion rendered in vivid color.", story:{material:'Brass with mineral enamel inlay',craft:'Cast, then hand-painted with enamel',tradition:'Festive devotional form',detail:'Multi-color enamel garland & throne detail',finished:'Sealed & hand-polished'}},
-  {id:nid(), cat:'brass', name:'Brass Horse & Cart', price:1450, images:[IMG.brass_horsecart], colors:['#a6772f'], material:'Solid brass', desc:"A finely detailed decorative brass cart and horse — traditional form, tabletop scale.", story:{material:'Solid brass',craft:'Cast in sections, hand-assembled',tradition:'Folk decorative form',detail:'Articulated wheel and harness detail',finished:'Antique brass finish'}},
-
-  // COPPER
-  {id:nid(), cat:'copper', name:'Floral Print Copper Bottle', price:950, images:[IMG.copper_single_floral], colors:['#b0643c'], material:'Pure copper, printed', desc:"Known for health benefits and traditional significance, handcrafted with care by skilled artisans from high-quality copper.", story:{material:'Pure sheet copper',craft:'Hand-spun & seamed',tradition:'Ayurvedic copper-water tradition',detail:'Digitally printed floral wrap, food-safe seal',finished:'Lacquer-sealed & polished'}},
-  {id:nid(), cat:'copper', name:'Classic Hammered Copper Bottle', price:1100, images:[IMG.copper_hammered], colors:['#b0643c'], material:'Pure copper, hand-hammered', desc:"A hand-hammered finish that connects daily ritual to centuries-old traditions of holistic wellbeing.", story:{material:'Pure sheet copper',craft:'Hand-hammered texture, panel by panel',tradition:'Ayurvedic copper-water tradition',detail:'All-over hammered texture',finished:'Buffed to a warm copper shine'}},
-  {id:nid(), cat:'copper', name:'Set of 3 — Matte Copper Bottles', price:2600, images:[IMG.copper_set_floral,IMG.hero_copper], colors:['#b0643c'], material:'Pure copper', desc:"A gifting set of three copper bottles, each hand-finished — practical purpose meets traditional significance.", story:{material:'Pure sheet copper',craft:'Hand-spun & seamed, three-piece set',tradition:'Ayurvedic copper-water tradition',detail:'Matte painted exteriors, copper interior',finished:'Lacquer-sealed'}},
-  {id:nid(), cat:'copper', name:'Travel Print Copper Bottle', price:980, images:[IMG.copper_car_print], colors:['#b0643c'], material:'Pure copper, printed', desc:"A playful printed wrap over a pure copper core — for everyday holistic hydration on the move.", story:{material:'Pure sheet copper',craft:'Hand-spun & seamed',tradition:'Ayurvedic copper-water tradition',detail:'Printed travel-motif wrap',finished:'Lacquer-sealed & polished'}},
-  {id:nid(), cat:'copper', name:'Wave-Textured Copper Bottle', price:1250, images:[IMG.copper_wave], colors:['#b0643c'], material:'Pure copper, hand-textured', desc:"A sculptural wave texture, hand-worked into solid copper — as much object as bottle.", story:{material:'Pure sheet copper',craft:'Hand-worked wave texture',tradition:'Ayurvedic copper-water tradition',detail:'Deep sculpted ripple pattern',finished:'Hand-polished'}},
-
-  // MARQUETRY
-  {id:nid(), cat:'marquetry', name:'Taj Mahal Marquetry Panel', price:3400, images:[IMG.hero_marquetry], colors:['#5c3a2e'], material:'Exotic seasoned wood veneer', desc:"A variety of exotic, handpicked, seasoned wood pieces cut and engraved with a laser beam, preserving natural color, texture and finish.", story:{material:'Handpicked seasoned wood veneers',craft:'Laser-cut and hand-fitted, piece by piece',tradition:'Traditional-yet-modern Indian marquetry',detail:'Fine architectural linework of the Taj Mahal',finished:'Framed & glass-fronted'}},
-  {id:nid(), cat:'marquetry', name:'Tridevi Marquetry Panel', price:3600, images:[IMG.marq_tridevi], colors:['#5c3a2e'], material:'Exotic seasoned wood veneer', desc:"Lakshmi, Ganesha and Saraswati rendered in natural wood tone — outstanding craftsmanship meeting devotional subject.", story:{material:'Handpicked seasoned wood veneers',craft:'Laser-cut and hand-assembled',tradition:'Classical tridevi devotional composition',detail:'Fine facial and ornament detailing',finished:'Framed with mount board'}},
-  {id:nid(), cat:'marquetry', name:'Royal Elephant Marquetry Panel', price:2900, images:[IMG.marq_elephant], colors:['#5c3a2e'], material:'Exotic seasoned wood veneer', desc:"A tall, elegant elephant-and-foliage composition — traditional subject, contemporary presentation.", story:{material:'Handpicked seasoned wood veneers',craft:'Laser-cut and hand-fitted',tradition:'Indian decorative wildlife motif',detail:'Layered foliage and elephant detailing',finished:'Framed & glass-fronted'}},
-  {id:nid(), cat:'marquetry', name:'Indian Classical Dances Panel', price:3100, images:[IMG.marq_dance], colors:['#5c3a2e'], material:'Exotic seasoned wood veneer', desc:"Six classical dance forms of India, captured mid-movement in natural wood marquetry.", story:{material:'Handpicked seasoned wood veneers',craft:'Laser-cut, hand-assembled figures',tradition:'India\'s classical dance heritage',detail:'Six distinct dance postures, labelled',finished:'Long-format framed panel'}},
-  {id:nid(), cat:'marquetry', name:'Save the Tiger Panel', price:2700, images:[IMG.marq_tiger], colors:['#5c3a2e'], material:'Exotic seasoned wood veneer', desc:"A conservation-themed piece — a tiger portrait rendered entirely in natural wood tone.", story:{material:'Handpicked seasoned wood veneers',craft:'Laser-cut portrait detailing',tradition:'Wildlife conservation motif',detail:'Fine fur-texture linework',finished:'Framed & glass-fronted'}},
-  {id:nid(), cat:'marquetry', name:'New Delhi Monuments Panel', price:2950, images:[IMG.marq_delhi], colors:['#5c3a2e'], material:'Exotic seasoned wood veneer', desc:"India Gate, the Lotus Temple and the Red Fort composed together — a skyline in wood.", story:{material:'Handpicked seasoned wood veneers',craft:'Laser-cut architectural detailing',tradition:'Modern Indian monument portraiture',detail:'Three landmark structures in one composition',finished:'Framed & glass-fronted'}},
-
-  // JUTE
-  {id:nid(), cat:'jute', name:'Peacock Embroidered Jute Tote', price:850, images:[IMG.jute_peacock], colors:['#c2404f'], material:'Natural jute fibre', desc:"Durable bags woven from natural jute fibres, showcasing creative designs that fuse classic technique with modern aesthetics.", story:{material:'Natural jute fibre',craft:'Hand-loomed jute canvas',tradition:'Eco-conscious Indian craft revival',detail:'Hand-embroidered peacock motif',finished:'Reinforced handles & base'}},
-  {id:nid(), cat:'jute', name:'Umbrella Print Jute Bag', price:680, images:[IMG.jute_umbrella], colors:['#e3c26a'], material:'Natural jute fibre', desc:"A playful printed jute tote — sustainable accessory meets everyday utility.", story:{material:'Natural jute fibre',craft:'Hand-loomed jute canvas',tradition:'Eco-conscious Indian craft revival',detail:'All-over printed pattern',finished:'Reinforced handles & base'}},
-  {id:nid(), cat:'jute', name:'Sunrise Yoga Jute Tote', price:720, images:[IMG.jute_yoga], colors:['#c99a2e'], material:'Natural jute fibre', desc:"Illustrated jute tote for the eco-conscious and mindful — functionality and environmental responsibility together.", story:{material:'Natural jute fibre',craft:'Hand-loomed jute canvas',tradition:'Eco-conscious Indian craft revival',detail:'Digitally printed illustration panel',finished:'Reinforced handles & base'}},
-  {id:nid(), cat:'jute', name:'Leopard Jungle Jute Tote', price:790, images:[IMG.jute_leopard], colors:['#333f2c'], material:'Natural jute fibre', desc:"A bold jungle-print jute tote — heritage material, contemporary graphic.", story:{material:'Natural jute fibre',craft:'Hand-loomed jute canvas',tradition:'Eco-conscious Indian craft revival',detail:'All-over jungle illustration',finished:'Reinforced handles & base'}},
-  {id:nid(), cat:'jute', name:'Birds & Blossom Jute Bag', price:740, images:[IMG.jute_birds], colors:['#e2a9b0'], material:'Natural jute fibre', desc:"A softly illustrated bird-and-branch motif on natural jute canvas.", story:{material:'Natural jute fibre',craft:'Hand-loomed jute canvas',tradition:'Eco-conscious Indian craft revival',detail:'Hand-finished appliqué-style print',finished:'Reinforced handles & base'}},
-  {id:nid(), cat:'jute', name:'Earth Day Tree Jute Tote', price:700, images:[IMG.jute_earthday], colors:['#333f2c'], material:'Natural jute fibre', desc:"A tree-of-life illustration on natural jute — a small everyday reminder of sustainable craft.", story:{material:'Natural jute fibre',craft:'Hand-loomed jute canvas',tradition:'Eco-conscious Indian craft revival',detail:'Digitally printed tree illustration',finished:'Reinforced handles & base'}},
-
-  // PILLOWS
-  {id:nid(), cat:'pillows', name:'Memory Foam Neck Pillow — Single Hump', price:990, images:[IMG.pillow_blue,IMG.pillow_black,IMG.pillow_pink], colors:['#2c6e77','#1c1815','#d98aa0'], material:'Memory foam, Holland premium fabric', desc:"Superior comfort with memory foam technology — contours to the shape of your neck for personalised support. Ideal for long trips, office naps, or relaxation at home.", story:{material:'High-density memory foam core',craft:'Cut, moulded & upholstered by hand',tradition:'Modern travel-comfort design',detail:'Holland premium fabric cover, 180 GSM',finished:'Stitched, quality-checked & packed'}},
-  {id:nid(), cat:'pillows', name:'Memory Foam Neck Pillow — Multi Hump', price:1150, images:[IMG.pillow_pinkwave,IMG.pillow_redwave,IMG.pillow_blackwave], colors:['#d98aa0','#c2404f','#1c1815'], material:'Memory foam, velvet cover', desc:"Ergonomic multi-hump shape with thick memory foam, soft removable velvet cover and a breathable cooling mesh panel.", story:{material:'Thick memory foam with cooling mesh',craft:'Multi-panel moulding & stitching',tradition:'Modern ergonomic travel design',detail:'Removable, washable velvet cover',finished:'Quality-checked & packed'}},
-  {id:nid(), cat:'pillows', name:'Fibre-Filled Hoodie Neck Pillow', price:850, images:[IMG.pillow_blue], colors:['#20263a'], material:'Hollow conjugated fibre fill', desc:"Ergonomically designed with a soft hoodie — perfect for travel, office breaks or working from home.", story:{material:'Hollow conjugated fibre fill',craft:'Hood-and-collar construction',tradition:'Modern travel-comfort design',detail:'Adjustable drawstring hood',finished:'Stitched, quality-checked & packed'}},
+  // NEW SHAWL & STOLE CATALOGUE — source: Finall Shawls product(3).docx
+  {
+  "id": "FC-SHAWL-01",
+  "cat": "shawls",
+  "name": "Royal Blue Jamavar-Pattern Viscose Stole",
+  "price": 1485,
+  "images": [
+    "assets/products/shawls/product-01-01.png",
+    "assets/products/shawls/product-01-02.png",
+    "assets/products/shawls/product-01-03.png",
+    "assets/products/shawls/product-01-04.png"
+  ],
+  "colors": [
+    "#b8a78b"
+  ],
+  "material": "Viscose",
+  "desc": "Bring timeless elegance to your look with this royal blue viscose stole, detailed with intricate beige-gold floral and paisley-inspired motifs. An ornate patterned border and matching tassels complete the design, making it a versatile accessory for festive occasions, celebrations, and everyday styling.",
+  "story": {
+    "material": "Viscose",
+    "craft": "The inventory row lists “Embroidery,” while the supplied specification graphic says “Woven Jamavar.” Confirm the actual technique before publishing.",
+    "tradition": "Jamavar-inspired motifs; avoid claiming a specific region or handmade technique unless verified.",
+    "detail": "Royal blue base, beige-gold floral and paisley motifs, decorative border, and tassels.",
+    "finished": "Tassels are visible in the supplied photos.",
+    "size": "30 × 82 inches",
+    "colour": "Royal blue with beige-gold motifs",
+    "design": "Floral and paisley-style pattern with ornate border",
+    "finish": "Decorative border with tassels"
+  },
+  "sku": "SH1040A",
+  "barcode": "8904544700636",
+  "size": "30 × 82 inches",
+  "colour": "Royal blue with beige-gold motifs",
+  "design": "Floral and paisley-style pattern with ornate border",
+  "finish": "Decorative border with tassels",
+  "hsn": "62141020",
+  "gst": "5% — confirm correct tax column against Excel headings"
+},
+  {
+  "id": "FC-SHAWL-02",
+  "cat": "shawls",
+  "name": "Dark Navy Elephant Motif Viscose Stole",
+  "price": 1485,
+  "images": [
+    "assets/products/shawls/product-02-01.png",
+    "assets/products/shawls/product-02-02.png",
+    "assets/products/shawls/product-02-03.png",
+    "assets/products/shawls/product-02-04.png"
+  ],
+  "colors": [
+    "#202536"
+  ],
+  "material": "Viscose",
+  "desc": "Make a statement with this dark navy viscose stole, adorned with intricate elephant motifs, delicate floral patterns and an ornate contrasting border. Rust, coral and beige-gold tones stand out against the deep base, while the decorative tassel finish completes the look. A distinctive accessory for festive styling, cultural celebrations and elevated everyday wear.",
+  "story": {
+    "material": "Viscose — copied from supplied row",
+    "craft": "The inventory row says “Embroidery.” Confirm whether the actual product is embroidered, woven, printed, or a combination before publishing.",
+    "tradition": "Elephant and floral motifs with an ornate decorative border; avoid claiming a specific regional origin unless verified.",
+    "detail": "Dark navy ground, elephant figures, floral detailing, central tree-like motif, and contrasting border.",
+    "finished": "Dark and beige-toned tassels are visible in the supplied photos.",
+    "size": "30 × 82 inches — copied from supplied row",
+    "colour": "Dark navy / black base with rust, coral, beige and gold-toned motifs",
+    "design": "Elephant motifs, floral patterning, decorative border and tree-like central motif",
+    "finish": "Contrasting tassels in dark and beige tones"
+  },
+  "sku": "SH1040A — copied from supplied row; verify because it duplicates the previous design",
+  "barcode": "8904544700636 — copied from supplied row; verify for this design",
+  "size": "30 × 82 inches — copied from supplied row",
+  "colour": "Dark navy / black base with rust, coral, beige and gold-toned motifs",
+  "design": "Elephant motifs, floral patterning, decorative border and tree-like central motif",
+  "finish": "Contrasting tassels in dark and beige tones",
+  "hsn": "62141020 — copied from supplied row; verify",
+  "gst": "5% — provisional; confirm against Excel headings"
+},
+  {
+  "id": "FC-SHAWL-03",
+  "cat": "shawls",
+  "name": "Crimson Floral Viscose Stole with Ornate Border",
+  "price": 1485,
+  "images": [
+    "assets/products/shawls/product-03-01.png",
+    "assets/products/shawls/product-03-02.png",
+    "assets/products/shawls/product-03-03.png",
+    "assets/products/shawls/product-03-04.png"
+  ],
+  "colors": [
+    "#8d2638"
+  ],
+  "material": "Viscose",
+  "desc": "Rich crimson tones and intricate golden floral detailing give this viscose stole a warm, festive character. An ornate paisley-inspired border frames the design, while coordinating tassels add a graceful finishing touch. Style it with occasion wear or use it to bring colour and pattern to an everyday ensemble.",
+  "story": {
+    "material": "Viscose — copied from supplied row",
+    "craft": "The inventory row lists “Embroidery,” and the supplied graphic says “Embroidered Design.” Confirm the actual technique before publishing.",
+    "tradition": "Floral and paisley-inspired decorative styling; specific regional origin is not verified.",
+    "detail": "Crimson ground, dense floral motifs, ornate gold-toned border and tassel finish.",
+    "finished": "Contrasting tassels are visible in the supplied photos.",
+    "size": "30 × 82 inches — copied from supplied row",
+    "colour": "Crimson / deep red with antique-gold, beige and olive-toned detailing",
+    "design": "All-over floral motifs with an ornate paisley-inspired border",
+    "finish": "Decorative border with contrasting tassels"
+  },
+  "sku": "SH1040A — copied from supplied row; verify for this design",
+  "barcode": "8904544700636 — copied from supplied row; verify for this design",
+  "size": "30 × 82 inches — copied from supplied row",
+  "colour": "Crimson / deep red with antique-gold, beige and olive-toned detailing",
+  "design": "All-over floral motifs with an ornate paisley-inspired border",
+  "finish": "Decorative border with contrasting tassels",
+  "hsn": "62141020 — copied from supplied row; verify",
+  "gst": "5% — provisional; confirm against Excel headings"
+},
+  {
+  "id": "FC-SHAWL-04",
+  "cat": "shawls",
+  "name": "Crimson Viscose Stole with Elephant Motif Border",
+  "price": 1555,
+  "images": [
+    "assets/products/shawls/product-04-01.png",
+    "assets/products/shawls/product-04-02.png",
+    "assets/products/shawls/product-04-03.png",
+    "assets/products/shawls/product-04-04.png"
+  ],
+  "colors": [
+    "#8d2638"
+  ],
+  "material": "Viscose",
+  "desc": "Make an elegant statement with this crimson viscose stole, designed with a rich red centre and a striking ivory-beige border featuring traditional elephant and floral motifs. Finished with coordinated tassels, it brings a refined touch to festive ensembles, celebrations and special occasions.",
+  "story": {
+    "material": "Viscose",
+    "craft": "Listed as embroidery in the supplied inventory. The photo shows decorative elephant motifs along the border; confirm the technique before making a more specific claim.",
+    "tradition": "Elephant and floral motifs; specific regional origin is not verified.",
+    "detail": "Crimson centre, ivory-beige side borders, dark red elephant motifs, fine ornamental edging.",
+    "finished": "Tassels in beige and red tones.",
+    "size": "30 × 82 inches",
+    "colour": "Crimson / deep red with ivory-beige border and dark red elephant motifs",
+    "design": "Plain-textured red centre with a decorative elephant and floral border",
+    "finish": "Contrasting border with beige and red-toned tassels"
+  },
+  "sku": "SH1041A",
+  "barcode": "8904544700643",
+  "size": "30 × 82 inches",
+  "colour": "Crimson / deep red with ivory-beige border and dark red elephant motifs",
+  "design": "Plain-textured red centre with a decorative elephant and floral border",
+  "finish": "Contrasting border with beige and red-toned tassels",
+  "hsn": "62141020",
+  "gst": "5% — confirm against the Excel column heading"
+},
+  {
+  "id": "FC-SHAWL-05",
+  "cat": "shawls",
+  "name": "Purple Paisley Viscose Stole with Ornate Border",
+  "price": 1555,
+  "images": [
+    "assets/products/shawls/product-05-01.png",
+    "assets/products/shawls/product-05-02.png",
+    "assets/products/shawls/product-05-03.png",
+    "assets/products/shawls/product-05-04.png"
+  ],
+  "colors": [
+    "#594064"
+  ],
+  "material": "Viscose",
+  "desc": "Discover rich, intricate detailing in this deep plum viscose stole, featuring sweeping paisley motifs and ornamental floral patterns in dusty pink, muted blue and beige tones. A finely patterned border frames the design, while olive-toned tassels provide a distinctive finish. Style it with occasion wear or use it to add colour and artistry to a refined everyday look.",
+  "story": {
+    "material": "Viscose",
+    "craft": "Listed as embroidery in the supplied inventory and graphic; verify whether it is embroidered, woven, printed, or a combination.",
+    "tradition": "Paisley and floral ornamental design; specific regional origin is not confirmed.",
+    "detail": "Deep plum base, large paisley motifs, layered floral detailing and ornate borders.",
+    "finished": "Olive-toned tassels are visible in the photos.",
+    "size": "30 × 82 inches",
+    "colour": "Deep plum / purple with dusty pink, muted blue, beige and olive details",
+    "design": "Large paisley motifs with intricate floral and ornamental borders",
+    "finish": "Olive-toned tassels"
+  },
+  "sku": "SH1041A — copied from supplied row; verify for this different design",
+  "barcode": "8904544700643 — copied from supplied row; verify for this different design",
+  "size": "30 × 82 inches",
+  "colour": "Deep plum / purple with dusty pink, muted blue, beige and olive details",
+  "design": "Large paisley motifs with intricate floral and ornamental borders",
+  "finish": "Olive-toned tassels",
+  "hsn": "62141020",
+  "gst": "5% — confirm against Excel column headings"
+},
+  {
+  "id": "FC-SHAWL-06",
+  "cat": "shawls",
+  "name": "Crimson Viscose Stole with Ornate Gold Border",
+  "price": 1555,
+  "images": [
+    "assets/products/shawls/product-06-01.png",
+    "assets/products/shawls/product-06-02.png",
+    "assets/products/shawls/product-06-03.png",
+    "assets/products/shawls/product-06-04.png"
+  ],
+  "colors": [
+    "#8d2638"
+  ],
+  "material": "Viscose",
+  "desc": "Elegant and striking, this deep crimson viscose stole pairs a rich, understated centre with an intricate antique-gold border featuring floral and paisley-inspired detailing. Finished with coordinating olive-toned tassels, it adds a refined traditional accent to festive outfits, celebrations and evening ensembles.",
+  "story": {
+    "material": "Viscose",
+    "craft": "Listed as embroidery in the supplied inventory and graphic; confirm whether the actual technique is embroidery, weaving, printing, or a combination.",
+    "tradition": "Floral and paisley-inspired ornamentation; specific regional origin is not verified.",
+    "detail": "Crimson body, gold-toned patterned side borders and ornate end panel.",
+    "finished": "Olive-toned tassels visible in the supplied photos.",
+    "size": "30 × 82 inches",
+    "colour": "Deep crimson red with antique-gold / mustard-gold detailing and olive-toned tassels",
+    "design": "Plain red centre with ornate floral and paisley-inspired border panels",
+    "finish": "Decorative end border and olive-toned tassels"
+  },
+  "sku": "SH1041A — copied from supplied row; verify for this design",
+  "barcode": "8904544700643 — copied from supplied row; verify for this design",
+  "size": "30 × 82 inches",
+  "colour": "Deep crimson red with antique-gold / mustard-gold detailing and olive-toned tassels",
+  "design": "Plain red centre with ornate floral and paisley-inspired border panels",
+  "finish": "Decorative end border and olive-toned tassels",
+  "hsn": "62141020",
+  "gst": "5% — confirm against Excel column headings"
+},
+  {
+  "id": "FC-SHAWL-07",
+  "cat": "shawls",
+  "name": "Multicolour Floral Viscose Stole with Pink Ornamental Border",
+  "price": 1655,
+  "images": [
+    "assets/products/shawls/product-07-01.png",
+    "assets/products/shawls/product-07-02.png",
+    "assets/products/shawls/product-07-03.png",
+    "assets/products/shawls/product-07-04.png"
+  ],
+  "colors": [
+    "#77808f"
+  ],
+  "material": "Viscose",
+  "desc": "Bring colour and artistry to your wardrobe with this slate blue-grey viscose stole, adorned with vibrant floral motifs in pink, magenta, orange, mustard and olive tones. A richly patterned pink ornamental border frames the design, creating a striking contrast and an elegant finish. Style it with festive outfits or add a colourful accent to everyday looks.",
+  "story": {
+    "material": "Viscose",
+    "craft": "Listed as embroidery in the supplied inventory and graphic; confirm whether the actual technique is embroidery, weaving, printing, or a combination.",
+    "tradition": "Floral and ornamental patterning; specific regional origin is not verified.",
+    "detail": "Blue-grey ground, multicolour floral motifs and a detailed pink-magenta border.",
+    "finished": "Clean-edged border visible in the photos; verify finishing details from the physical product.",
+    "size": "30 × 82 inches",
+    "colour": "Slate blue-grey base with pink, magenta, orange, mustard and olive floral motifs",
+    "design": "All-over floral motifs with an ornate magenta-pink decorative border",
+    "finish": "Decorative border; no tassels are clearly visible in the supplied images"
+  },
+  "sku": "SH1042A",
+  "barcode": "8904544700650",
+  "size": "30 × 82 inches",
+  "colour": "Slate blue-grey base with pink, magenta, orange, mustard and olive floral motifs",
+  "design": "All-over floral motifs with an ornate magenta-pink decorative border",
+  "finish": "Decorative border; no tassels are clearly visible in the supplied images",
+  "hsn": "62141020",
+  "gst": "5% — confirm against Excel column headings"
+},
+  {
+  "id": "FC-SHAWL-08",
+  "cat": "shawls",
+  "name": "Ivory Fine Wool Stole with Multicolour Elephant Motifs",
+  "price": 3935,
+  "images": [
+    "assets/products/shawls/product-08-01.png",
+    "assets/products/shawls/product-08-02.png",
+    "assets/products/shawls/product-08-03.png",
+    "assets/products/shawls/product-08-04.png"
+  ],
+  "colors": [
+    "#e7dfcc"
+  ],
+  "material": "Fine wool, as listed in supplied inventory row",
+  "desc": "Soft ivory tones and colourful elephant motifs give this fine wool stole a graceful, understated character. Rows of decorative elephants in muted pink, rust, beige and sage-green sit against a subtly textured natural ground, creating a distinctive design that feels elegant without being overpowering. Style it over occasion wear or layer it for a refined everyday look.",
+  "story": {
+    "material": "Fine wool, as listed in supplied inventory row",
+    "craft": "Listed as embroidery; confirm whether the motifs are embroidered, woven, printed, or a combination before making a definitive claim.",
+    "tradition": "Elephant motif design; specific regional origin is not confirmed.",
+    "detail": "Ivory textured base, multicolour elephant motifs arranged in horizontal rows, muted earthy palette.",
+    "finished": "Verify the physical product's edge and fringe finishing before publishing.",
+    "size": "30 × 82 inches",
+    "colour": "Ivory / natural cream with muted pink, rust, beige and sage-green elephant motifs",
+    "design": "Textured ivory body with rows of colourful elephant motifs near the lower border",
+    "finish": "Light, natural-looking edges; confirm exact finishing details from the physical product"
+  },
+  "sku": "SH1043A",
+  "barcode": "8904544700667",
+  "size": "30 × 82 inches",
+  "colour": "Ivory / natural cream with muted pink, rust, beige and sage-green elephant motifs",
+  "design": "Textured ivory body with rows of colourful elephant motifs near the lower border",
+  "finish": "Light, natural-looking edges; confirm exact finishing details from the physical product",
+  "hsn": "62141020",
+  "gst": "5% — confirm against Excel column headings"
+},
+  {
+  "id": "FC-SHAWL-09",
+  "cat": "shawls",
+  "name": "Ivory Fine Wool Stole with Pastel Elephant Motifs",
+  "price": 3935,
+  "images": [
+    "assets/products/shawls/product-09-01.png",
+    "assets/products/shawls/product-09-02.png",
+    "assets/products/shawls/product-09-03.png",
+    "assets/products/shawls/product-09-04.png"
+  ],
+  "colors": [
+    "#e7dfcc"
+  ],
+  "material": "Fine wool",
+  "desc": "Set off a soft, natural look with this ivory fine wool stole, featuring a subtle textured surface and a row of charming elephant motifs in pastel coral, dusty pink, teal and muted blue. The understated cream base lets the colourful motif band stand out beautifully. A versatile accent for relaxed occasions, thoughtful gifting and elegant everyday layering.",
+  "story": {
+    "material": "Fine wool",
+    "craft": "Listed as embroidery; confirm whether motifs are embroidered, woven, printed, or a combination before making a definitive claim.",
+    "tradition": "Elephant motif design; no specific regional origin has been confirmed.",
+    "detail": "Natural ivory base, textured surface and pastel elephant motifs arranged along the lower portion.",
+    "finished": "Confirm edge finishing and any fringe details from the physical product.",
+    "size": "30 × 82 inches, as listed in supplied row",
+    "colour": "Ivory / natural cream with pastel coral, dusty pink, teal and muted blue elephant motifs",
+    "design": "Textured ivory body with a row of large colourful elephant motifs near the lower edge",
+    "finish": "Soft natural-looking edges; exact finishing to be confirmed from the physical product"
+  },
+  "sku": "SH1043A — repeated from previous design; verify variant/SKU structure",
+  "barcode": "8904544700667 — repeated from previous design; verify whether shared or unique",
+  "size": "30 × 82 inches, as listed in supplied row",
+  "colour": "Ivory / natural cream with pastel coral, dusty pink, teal and muted blue elephant motifs",
+  "design": "Textured ivory body with a row of large colourful elephant motifs near the lower edge",
+  "finish": "Soft natural-looking edges; exact finishing to be confirmed from the physical product",
+  "hsn": "62141020",
+  "gst": "5% — confirm against Excel column headings"
+},
+  {
+  "id": "FC-SHAWL-10",
+  "cat": "shawls",
+  "name": "Beige Checked Fine Wool Stole",
+  "price": 3935,
+  "images": [
+    "assets/products/shawls/product-10-01.png",
+    "assets/products/shawls/product-10-02.png",
+    "assets/products/shawls/product-10-03.png",
+    "assets/products/shawls/product-10-04.png"
+  ],
+  "colors": [
+    "#e7dfcc"
+  ],
+  "material": "Fine wool, according to the supplied inventory row",
+  "desc": "Understated and versatile, this beige checked fine wool stole features a tonal grid in natural ivory, beige and taupe. Its softly textured appearance and calm neutral palette make it an easy layer for workwear, travel and everyday styling. Pair it with warm neutrals or deeper colours for a polished, effortless look.",
+  "story": {
+    "material": "Fine wool, according to the supplied inventory row",
+    "craft": "The specification graphic says woven fabric and checked pattern, while the inventory description says embroidery. Verify the physical product and Excel record before publishing the technique.",
+    "tradition": "",
+    "detail": "Tonal beige-and-ivory checks across the length, with a subtle woven texture.",
+    "finished": "Confirm edge finish and exact dimensions against the physical product.",
+    "size": "30 × 82 inches, according to the supplied inventory row",
+    "colour": "Natural beige, ivory and taupe",
+    "design": "Subtle checked / windowpane pattern with a soft, tonal grid",
+    "finish": "Lightweight-looking fabric with softly uneven ends in the photos; confirm exact finish from the physical product"
+  },
+  "sku": "SH1043A — repeated from previous row; verify for this design",
+  "barcode": "8904544700667 — repeated from previous row; verify for this design",
+  "size": "30 × 82 inches, according to the supplied inventory row",
+  "colour": "Natural beige, ivory and taupe",
+  "design": "Subtle checked / windowpane pattern with a soft, tonal grid",
+  "finish": "Lightweight-looking fabric with softly uneven ends in the photos; confirm exact finish from the physical product",
+  "hsn": "62141020",
+  "gst": "5% — confirm against Excel column headings"
+},
+  {
+  "id": "FC-SHAWL-11",
+  "cat": "shawls",
+  "name": "Beige Fine Wool Stole with Multicolour Elephant Motifs",
+  "price": 3935,
+  "images": [
+    "assets/products/shawls/product-11-01.png",
+    "assets/products/shawls/product-11-02.png",
+    "assets/products/shawls/product-11-03.png",
+    "assets/products/shawls/product-11-04.png"
+  ],
+  "colors": [
+    "#b8a78b"
+  ],
+  "material": "Fine wool",
+  "desc": "Warm champagne-beige tones give this fine wool stole a soft, sophisticated look, complemented by rows of elephant motifs in muted coral, dusty pink, lavender, teal-blue and sage green. A delicate tonal texture adds depth to the natural-looking base, while the colourful elephant border brings a distinctive heritage-inspired accent. Style it over occasion wear or add an elegant touch to everyday layering.",
+  "story": {
+    "material": "Fine wool",
+    "craft": "The inventory says embroidery, but the precise construction should be confirmed from the physical item before making a definitive technique claim.",
+    "tradition": "",
+    "detail": "Champagne-beige ground, subtle ornamental texture and multicolour elephant rows along the lower portion.",
+    "finished": "Confirm edge finishing and exact dimensions against the physical product.",
+    "size": "30 × 82 inches, as listed in supplied inventory row",
+    "colour": "Warm beige / champagne with muted coral, dusty pink, teal-blue, lavender and sage-green elephant motifs",
+    "design": "Subtle tonal ornamental texture across the body with rows of colourful elephant motifs near the lower portion",
+    "finish": "Soft, light-looking drape with natural-looking edges; confirm exact finishing details from the physical product"
+  },
+  "sku": "SH1043A — repeated from supplied row; verify variant/SKU structure",
+  "barcode": "8904544700667 — repeated from supplied row; verify whether shared or unique",
+  "size": "30 × 82 inches, as listed in supplied inventory row",
+  "colour": "Warm beige / champagne with muted coral, dusty pink, teal-blue, lavender and sage-green elephant motifs",
+  "design": "Subtle tonal ornamental texture across the body with rows of colourful elephant motifs near the lower portion",
+  "finish": "Soft, light-looking drape with natural-looking edges; confirm exact finishing details from the physical product",
+  "hsn": "62141020",
+  "gst": "5% — confirm against Excel column headings"
+},
+  {
+  "id": "FC-SHAWL-12",
+  "cat": "shawls",
+  "name": "Teal and Beige Fine Wool Stole with Ornamental Motif Border",
+  "price": 3935,
+  "images": [
+    "assets/products/shawls/product-12-01.png",
+    "assets/products/shawls/product-12-02.png",
+    "assets/products/shawls/product-12-03.png",
+    "assets/products/shawls/product-12-04.png"
+  ],
+  "colors": [
+    "#b8a78b"
+  ],
+  "material": "Fine wool",
+  "desc": "A rich blend of muted teal and warm beige gives this fine wool stole a distinctive, heritage-inspired look. Its softly textured surface is complemented by a broad ornamental border featuring repeating teal motifs and intricate geometric detailing. Elegant and versatile, it can be layered over occasion wear or styled as a statement accent for everyday outfits.",
+  "story": {
+    "material": "Fine wool",
+    "craft": "Listed as embroidery; confirm the actual construction method from the physical item before making a definitive claim.",
+    "tradition": "",
+    "detail": "Muted teal and beige palette, horizontal textured pattern and repeated motif band.",
+    "finished": "Confirm edge finishing and dimensions against the physical product.",
+    "size": "30 × 82 inches",
+    "colour": "Muted teal / blue-green and beige with darker teal ornamental motifs",
+    "design": "Textured horizontal tonal pattern with a broad decorative band of repeating ornamental motifs and geometric borders",
+    "finish": "Decorative end border; edge finish should be checked against the physical product"
+  },
+  "sku": "SH1043A — repeated from supplied row; verify variant/SKU structure",
+  "barcode": "8904544700667 — repeated from supplied row; verify whether shared or unique",
+  "size": "30 × 82 inches",
+  "colour": "Muted teal / blue-green and beige with darker teal ornamental motifs",
+  "design": "Textured horizontal tonal pattern with a broad decorative band of repeating ornamental motifs and geometric borders",
+  "finish": "Decorative end border; edge finish should be checked against the physical product",
+  "hsn": "62141020",
+  "gst": "5% — confirm against Excel column headings"
+},
+  {
+  "id": "FC-SHAWL-13",
+  "cat": "shawls",
+  "name": "Ivory Fine Wool Stole with Multicolour Floral Border and Striped Fringe",
+  "price": 3935,
+  "images": [
+    "assets/products/shawls/product-13-01.png",
+    "assets/products/shawls/product-13-02.png",
+    "assets/products/shawls/product-13-03.png",
+    "assets/products/shawls/product-13-04.png"
+  ],
+  "colors": [
+    "#e7dfcc"
+  ],
+  "material": "Fine wool",
+  "desc": "Elegant ivory tones meet expressive colour in this fine wool stole, finished with a richly detailed floral border in turquoise, coral, pink, magenta and orange. A softly textured body keeps the look refined, while the multicolour striped fringe adds a playful finishing touch. Style it with festive outfits or use it to bring a vibrant accent to a neutral ensemble.",
+  "story": {
+    "material": "Fine wool",
+    "craft": "Listed as embroidery; confirm whether the floral border is embroidered, woven, printed, or a combination before making a definitive claim.",
+    "tradition": "",
+    "detail": "Ivory textured body, multicolour floral band and contrasting stripe fringe.",
+    "finished": "Decorative end border and coloured fringe visible in the photos.",
+    "size": "30 × 82 inches",
+    "colour": "Ivory / cream with turquoise, coral, pink, magenta, orange and muted blue detailing",
+    "design": "Textured ivory body with an ornate multicolour floral border and alternating coloured stripe fringe",
+    "finish": "Decorative border with multicolour fringe at the ends"
+  },
+  "sku": "SH1043A — repeated from supplied row; verify variant/SKU structure",
+  "barcode": "8904544700667 — repeated from supplied row; verify whether shared or unique",
+  "size": "30 × 82 inches",
+  "colour": "Ivory / cream with turquoise, coral, pink, magenta, orange and muted blue detailing",
+  "design": "Textured ivory body with an ornate multicolour floral border and alternating coloured stripe fringe",
+  "finish": "Decorative border with multicolour fringe at the ends",
+  "hsn": "62141020",
+  "gst": "5% — confirm against Excel column headings"
+},
+  {
+  "id": "FC-SHAWL-14",
+  "cat": "shawls",
+  "name": "Solid Colour Fine Wool Shawl",
+  "price": 3615,
+  "images": [
+    "assets/products/shawls/product-14-01.png",
+    "assets/products/shawls/product-14-02.png",
+    "assets/products/shawls/product-14-03.png",
+    "assets/products/shawls/product-14-04.png",
+    "assets/products/shawls/product-14-05.png"
+  ],
+  "colors": [
+    "#9ccbd0"
+  ],
+  "material": "Fine wool",
+  "desc": "A refined everyday essential, this solid-colour fine wool shawl comes in a soft pale aqua shade with a subtle woven texture and a clean, understated finish. Its versatile design layers easily over everyday outfits, office wear and occasion looks. The supplied colour-range image shows additional shades; available colours and sizes should be confirmed before listing each variant.",
+  "story": {
+    "material": "Fine wool",
+    "craft": "Embroidery, as stated in the supplied inventory row and specification image",
+    "tradition": "",
+    "detail": "Plain solid-colour body with a subtle woven texture",
+    "finished": "Lightweight drape with fringe at both ends",
+    "size": "30 × 82 inches, as supplied",
+    "colour": "Pale aqua / light blue",
+    "design": "Plain solid-colour body with a subtle woven texture",
+    "finish": "Simple plain finish; edge finish should be confirmed against the physical product"
+  },
+  "sku": "SH1045A",
+  "barcode": "8904544700681",
+  "size": "30 × 82 inches, as supplied",
+  "colour": "Pale aqua / light blue",
+  "design": "Plain solid-colour body with a subtle woven texture",
+  "finish": "Simple plain finish; edge finish should be confirmed against the physical product",
+  "hsn": "62141020",
+  "gst": "5%, as supplied; confirm against Excel headings"
+},
+  {
+  "id": "FC-SHAWL-15",
+  "cat": "shawls",
+  "name": "Mustard Yellow Viscose Stole with White Floral Embroidery",
+  "price": 1325,
+  "images": [
+    "assets/products/shawls/product-15-01.png",
+    "assets/products/shawls/product-15-02.png",
+    "assets/products/shawls/product-15-03.png",
+    "assets/products/shawls/product-15-04.png"
+  ],
+  "colors": [
+    "#e7dfcc"
+  ],
+  "material": "Viscose",
+  "desc": "Bring a warm pop of colour to your wardrobe with this mustard-yellow viscose stole. Delicate ivory floral embroidery, diagonal detailing and ornate borders create a refined heritage-inspired look, while the lightweight drape and soft fringe make it easy to style for festive occasions or everyday elegance.",
+  "story": {
+    "material": "Viscose",
+    "craft": "Embroidery, according to the supplied inventory row and specification image",
+    "tradition": "",
+    "detail": "Diagonal decorative lines, floral motifs and ornate borders",
+    "finished": "Tassels / fringe at the ends",
+    "size": "30 × 82 inches, as supplied",
+    "colour": "Mustard / golden yellow with ivory-white embroidery",
+    "design": "Diagonal decorative lines, floral motifs and ornate borders",
+    "finish": "Lightweight drape with fringe at both ends"
+  },
+  "sku": "SH1046A",
+  "barcode": "8904544700698",
+  "size": "30 × 82 inches, as supplied",
+  "colour": "Mustard / golden yellow with ivory-white embroidery",
+  "design": "Diagonal decorative lines, floral motifs and ornate borders",
+  "finish": "Lightweight drape with fringe at both ends",
+  "hsn": "62141020",
+  "gst": "5%, as supplied; confirm against Excel column headings"
+},
+  {
+  "id": "FC-SHAWL-16",
+  "cat": "shawls",
+  "name": "Dusty Rose Viscose Stole with Ivory Floral Embroidery",
+  "price": 1325,
+  "images": [
+    "assets/products/shawls/product-16-01.png",
+    "assets/products/shawls/product-16-02.png",
+    "assets/products/shawls/product-16-03.png"
+  ],
+  "colors": [
+    "#e7dfcc"
+  ],
+  "material": "Viscose",
+  "desc": "Soft dusty-rose tones meet delicate ivory floral embroidery in this elegant viscose stole. Intricate all-over ornamental detailing is balanced by a clean solid-colour end panel, while small floral accents add a gentle touch of colour. Finished with fine tassels, it brings a graceful, heritage-inspired finish to festive outfits and everyday styling.",
+  "story": {
+    "material": "Viscose",
+    "craft": "Inventory row says embroidery; the supplied visuals appear to show a woven/printed geometric design. Verify the technique before publishing.",
+    "tradition": "",
+    "detail": "Dense ornamental floral pattern, decorative borders, scattered floral accents and a solid dusty-rose end panel",
+    "finished": "Fringed edges",
+    "size": "30 × 82 inches",
+    "colour": "Dusty rose / peach pink with ivory-white embroidery and small multicolour floral accents",
+    "design": "Dense ornamental floral pattern, decorative borders, scattered floral accents and a solid dusty-rose end panel",
+    "finish": "Tassels / fringe at the ends"
+  },
+  "sku": "SH1046A — repeated from the previous product row; verify whether this is a colour variant",
+  "barcode": "8904544700698 — repeated from the previous product row; verify variant/barcode mapping",
+  "size": "30 × 82 inches",
+  "colour": "Dusty rose / peach pink with ivory-white embroidery and small multicolour floral accents",
+  "design": "Dense ornamental floral pattern, decorative borders, scattered floral accents and a solid dusty-rose end panel",
+  "finish": "Tassels / fringe at the ends",
+  "hsn": "62141020",
+  "gst": "5%, as supplied; verify against the Excel column headings"
+},
+  {
+  "id": "FC-SHAWL-17",
+  "cat": "shawls",
+  "name": "Sage and Mustard Geometric Viscose Stole",
+  "price": 1365,
+  "images": [
+    "assets/products/shawls/product-17-01.png",
+    "assets/products/shawls/product-17-02.png",
+    "assets/products/shawls/product-17-03.png",
+    "assets/products/shawls/product-17-04.png"
+  ],
+  "colors": [
+    "#e7dfcc"
+  ],
+  "material": "Viscose",
+  "desc": "Bring a fresh touch of colour to everyday styling with this sage-green and mustard viscose stole. Its repeating geometric pattern is balanced by a contrasting charcoal ornamental border, while the soft ivory accents keep the palette versatile. Finished with delicate fringe, it offers an easy drape for both casual and occasion wear.",
+  "story": {
+    "material": "Viscose",
+    "craft": "The supplied specification image says woven design. The inventory row says embroidery; verify the correct technique in Excel.",
+    "tradition": "",
+    "detail": "Repeating diagonal geometric pattern with a contrasting ornamental border",
+    "finished": "Fringed ends",
+    "size": "30 × 82 inches",
+    "colour": "Sage green, mustard yellow, ivory and charcoal-black border",
+    "design": "Repeating diagonal geometric pattern with a contrasting ornamental border",
+    "finish": "Fringed edges"
+  },
+  "sku": "SH1047A",
+  "barcode": "8904544700704",
+  "size": "30 × 82 inches",
+  "colour": "Sage green, mustard yellow, ivory and charcoal-black border",
+  "design": "Repeating diagonal geometric pattern with a contrasting ornamental border",
+  "finish": "Fringed edges",
+  "hsn": "62141020",
+  "gst": "5%, as supplied; verify against Excel column headings"
+},
+  {
+  "id": "FC-SHAWL-18",
+  "cat": "shawls",
+  "name": "Ivory Multicolour Motif Viscose Stole",
+  "price": 1365,
+  "images": [
+    "assets/products/shawls/product-18-01.png",
+    "assets/products/shawls/product-18-02.png",
+    "assets/products/shawls/product-18-03.png",
+    "assets/products/shawls/product-18-04.png"
+  ],
+  "colors": [
+    "#e7dfcc"
+  ],
+  "material": "Viscose",
+  "desc": "Light and versatile, this ivory viscose stole features a playful repeat of rust, terracotta, mustard, and charcoal motifs. The subtle diagonal arrangement adds movement while keeping the overall look easy to style. Finished with delicate fringe, it brings a relaxed, contemporary accent to everyday and occasion wear.",
+  "story": {
+    "material": "Viscose",
+    "craft": "Printed design, as shown in the specification graphic. Inventory description includes “Embriodery”; verify against the Excel headers/product master.",
+    "tradition": "",
+    "detail": "Small repeated abstract motifs arranged diagonally across the fabric",
+    "finished": "Decorative tassels at the ends",
+    "size": "30 × 82 inches",
+    "colour": "Ivory base with rust, terracotta, mustard, and charcoal motifs",
+    "design": "Small repeated abstract motifs arranged diagonally across the fabric",
+    "finish": "Fringed ends"
+  },
+  "sku": "SH1047A — same as the previous product row; verify whether this is a colour/design variant",
+  "barcode": "8904544700704 — same as the previous product row; verify variant/barcode mapping",
+  "size": "30 × 82 inches",
+  "colour": "Ivory base with rust, terracotta, mustard, and charcoal motifs",
+  "design": "Small repeated abstract motifs arranged diagonally across the fabric",
+  "finish": "Fringed ends",
+  "hsn": "62141020",
+  "gst": "5%, as supplied; verify against Excel column headings"
+},
+  {
+  "id": "FC-SHAWL-19",
+  "cat": "shawls",
+  "name": "Maroon Paisley-Print Viscose Stole",
+  "price": 1485,
+  "images": [
+    "assets/products/shawls/product-19-01.png",
+    "assets/products/shawls/product-19-02.png",
+    "assets/products/shawls/product-19-03.png",
+    "assets/products/shawls/product-19-04.png"
+  ],
+  "colors": [
+    "#e7dfcc"
+  ],
+  "material": "Viscose",
+  "desc": "Rich maroon tones set the stage for an intricate paisley-inspired print, accented with ivory, muted blue and warm rust details. An ornate border frames the design, while decorative tassels complete the stole with a graceful finish. Lightweight viscose and an easy drape make it a versatile accent for festive looks, evening wear and everyday styling.",
+  "story": {
+    "material": "Viscose",
+    "craft": "Embroidery, as stated in the supplied inventory row; visual images alone do not verify the technique",
+    "tradition": "",
+    "detail": "All-over paisley-inspired motifs with an ornamental border",
+    "finished": "Decorative tassels at the ends",
+    "size": "30 × 82 inches",
+    "colour": "Maroon / burgundy with ivory, muted blue and warm rust accents",
+    "design": "All-over paisley-inspired motifs with an ornamental border",
+    "finish": "Decorative tassels at the ends"
+  },
+  "sku": "SH1048A",
+  "barcode": "8904544700711",
+  "size": "30 × 82 inches",
+  "colour": "Maroon / burgundy with ivory, muted blue and warm rust accents",
+  "design": "All-over paisley-inspired motifs with an ornamental border",
+  "finish": "Decorative tassels at the ends",
+  "hsn": "62141020",
+  "gst": "5%, as supplied; verify against Excel column headings"
+},
+  {
+  "id": "FC-SHAWL-20",
+  "cat": "shawls",
+  "name": "Black & Ivory Floral-Border Viscose Stole",
+  "price": 1485,
+  "images": [
+    "assets/products/shawls/product-20-01.png",
+    "assets/products/shawls/product-20-02.png",
+    "assets/products/shawls/product-20-03.png"
+  ],
+  "colors": [
+    "#e7dfcc"
+  ],
+  "material": "Viscose",
+  "desc": "A timeless black base is paired with delicate ivory floral motifs and a richly detailed paisley-inspired border. The contrasting palette brings definition to the pattern, while two-tone tassels finish the stole with a refined touch. Lightweight viscose and an easy drape make it a versatile layer for both traditional and contemporary looks.",
+  "story": {
+    "material": "Viscose",
+    "craft": "Embroidery, as stated in the supplied inventory row; visual images alone do not verify the technique",
+    "tradition": "",
+    "detail": "Dense small floral repeat with a broad paisley-inspired ornamental border",
+    "finished": "Decorative tassels at the ends",
+    "size": "30 × 82 inches",
+    "colour": "Black with ivory / beige motifs and black-and-ivory tassels",
+    "design": "Dense small floral repeat with a broad paisley-inspired ornamental border",
+    "finish": "Decorative tassels at the ends"
+  },
+  "sku": "SH1040A — verify because this SKU was used for earlier, differently coloured products",
+  "barcode": "8904544700636 — verify because this barcode was used in earlier product rows",
+  "size": "30 × 82 inches",
+  "colour": "Black with ivory / beige motifs and black-and-ivory tassels",
+  "design": "Dense small floral repeat with a broad paisley-inspired ornamental border",
+  "finish": "Decorative tassels at the ends",
+  "hsn": "62141020",
+  "gst": "5%, as supplied; verify against Excel column headings"
+},
+  // NEW VISUAL-CATALOGUE PRODUCTS — pricing/specifications pending approved source records.
+  {
+    "id": "FC0006",
+    "cat": "brass",
+    "name": "Seated Ganesha with Coloured Inlay",
+    "price": null,
+    "images": [
+      "assets/products/brass/product-01.png"
+    ],
+    "colors": [],
+    "material": "Not specified in supplied catalogue",
+    "desc": "A seated Ganesha figure with antique-gold detailing and turquoise, red and blue decorative sections. Material, dimensions, finish, capacity, care details and selling price were not supplied in the reference catalogue.",
+    "story": {
+      "image reference": "Original supplied product photograph",
+      "verified visual description": "A seated Ganesha figure with antique-gold detailing and turquoise, red and blue decorative sections.",
+      "commercial details": "SKU, barcode, material, dimensions and selling price require confirmation from approved product records."
+    }
+  },
+  {
+    "id": "FC0007",
+    "cat": "brass",
+    "name": "Gold-Tone Leopard Figurine",
+    "price": null,
+    "images": [
+      "assets/products/brass/product-02.png"
+    ],
+    "colors": [],
+    "material": "Not specified in supplied catalogue",
+    "desc": "A spotted decorative big-cat figurine displayed on a light stone-look plinth. Material, dimensions, finish, capacity, care details and selling price were not supplied in the reference catalogue.",
+    "story": {
+      "image reference": "Original supplied product photograph",
+      "verified visual description": "A spotted decorative big-cat figurine displayed on a light stone-look plinth.",
+      "commercial details": "SKU, barcode, material, dimensions and selling price require confirmation from approved product records."
+    }
+  },
+  {
+    "id": "FC0008",
+    "cat": "brass",
+    "name": "Ornate Cow and Calf Figurine",
+    "price": null,
+    "images": [
+      "assets/products/brass/product-03.jpg"
+    ],
+    "colors": [],
+    "material": "Not specified in supplied catalogue",
+    "desc": "An intricately decorated cow-and-calf sculpture on a round ornamental base. Material, dimensions, finish, capacity, care details and selling price were not supplied in the reference catalogue.",
+    "story": {
+      "image reference": "Original supplied product photograph",
+      "verified visual description": "An intricately decorated cow-and-calf sculpture on a round ornamental base.",
+      "commercial details": "SKU, barcode, material, dimensions and selling price require confirmation from approved product records."
+    }
+  },
+  {
+    "id": "FC0009",
+    "cat": "brass",
+    "name": "Dancing Ganesha on Ornate Pedestal",
+    "price": null,
+    "images": [
+      "assets/products/brass/product-04.png"
+    ],
+    "colors": [],
+    "material": "Not specified in supplied catalogue",
+    "desc": "A dancing Ganesha figure presented on a richly detailed bell-shaped pedestal. Material, dimensions, finish, capacity, care details and selling price were not supplied in the reference catalogue.",
+    "story": {
+      "image reference": "Original supplied product photograph",
+      "verified visual description": "A dancing Ganesha figure presented on a richly detailed bell-shaped pedestal.",
+      "commercial details": "SKU, barcode, material, dimensions and selling price require confirmation from approved product records."
+    }
+  },
+  {
+    "id": "FC0010",
+    "cat": "brass",
+    "name": "Durga Devotional Figurine",
+    "price": null,
+    "images": [
+      "assets/products/brass/product-05.jpg"
+    ],
+    "colors": [],
+    "material": "Not specified in supplied catalogue",
+    "desc": "A devotional figure of Durga seated on her mount. Material, dimensions, finish, capacity, care details and selling price were not supplied in the reference catalogue.",
+    "story": {
+      "image reference": "Original supplied product photograph",
+      "verified visual description": "A devotional figure of Durga seated on her mount.",
+      "commercial details": "SKU, barcode, material, dimensions and selling price require confirmation from approved product records."
+    }
+  },
+  {
+    "id": "FC-BRASS-06",
+    "cat": "brass",
+    "name": "Vishnu beneath the Serpent Canopy",
+    "price": null,
+    "images": [
+      "assets/products/brass/product-06.png"
+    ],
+    "colors": [],
+    "material": "Not specified in supplied catalogue",
+    "desc": "A Vishnu devotional sculpture beneath a multi-hooded serpent canopy. Material, dimensions, finish, capacity, care details and selling price were not supplied in the reference catalogue.",
+    "story": {
+      "image reference": "Original supplied product photograph",
+      "verified visual description": "A Vishnu devotional sculpture beneath a multi-hooded serpent canopy.",
+      "commercial details": "SKU, barcode, material, dimensions and selling price require confirmation from approved product records."
+    }
+  },
+  {
+    "id": "FC-BRASS-07",
+    "cat": "brass",
+    "name": "Peacock Wall-Hanging Diya",
+    "price": null,
+    "images": [
+      "assets/products/brass/product-07.png"
+    ],
+    "colors": [],
+    "material": "Not specified in supplied catalogue",
+    "desc": "A peacock-form wall-mounted hanging oil lamp with a suspended diya bowl. Material, dimensions, finish, capacity, care details and selling price were not supplied in the reference catalogue.",
+    "story": {
+      "image reference": "Original supplied product photograph",
+      "verified visual description": "A peacock-form wall-mounted hanging oil lamp with a suspended diya bowl.",
+      "commercial details": "SKU, barcode, material, dimensions and selling price require confirmation from approved product records."
+    }
+  },
+  {
+    "id": "FC-BRASS-08",
+    "cat": "brass",
+    "name": "Krishna and Radha Pair",
+    "price": null,
+    "images": [
+      "assets/products/brass/product-08.png"
+    ],
+    "colors": [],
+    "material": "Not specified in supplied catalogue",
+    "desc": "A pair of ornate standing devotional figures with colourful decorative accents. Material, dimensions, finish, capacity, care details and selling price were not supplied in the reference catalogue.",
+    "story": {
+      "image reference": "Original supplied product photograph",
+      "verified visual description": "A pair of ornate standing devotional figures with colourful decorative accents.",
+      "commercial details": "SKU, barcode, material, dimensions and selling price require confirmation from approved product records."
+    }
+  },
+  {
+    "id": "FC-BRASS-09",
+    "cat": "brass",
+    "name": "Seated Buddha Figure",
+    "price": null,
+    "images": [
+      "assets/products/brass/product-09.png"
+    ],
+    "colors": [],
+    "material": "Not specified in supplied catalogue",
+    "desc": "A serene seated Buddha sculpture with an aged bronze-tone appearance. Material, dimensions, finish, capacity, care details and selling price were not supplied in the reference catalogue.",
+    "story": {
+      "image reference": "Original supplied product photograph",
+      "verified visual description": "A serene seated Buddha sculpture with an aged bronze-tone appearance.",
+      "commercial details": "SKU, barcode, material, dimensions and selling price require confirmation from approved product records."
+    }
+  },
+  {
+    "id": "FC-BRASS-10",
+    "cat": "brass",
+    "name": "Venkateshwara Standing Figure",
+    "price": null,
+    "images": [
+      "assets/products/brass/product-10.png"
+    ],
+    "colors": [],
+    "material": "Not specified in supplied catalogue",
+    "desc": "A standing Venkateshwara devotional figure with an ornate arch-like frame. Material, dimensions, finish, capacity, care details and selling price were not supplied in the reference catalogue.",
+    "story": {
+      "image reference": "Original supplied product photograph",
+      "verified visual description": "A standing Venkateshwara devotional figure with an ornate arch-like frame.",
+      "commercial details": "SKU, barcode, material, dimensions and selling price require confirmation from approved product records."
+    }
+  },
+  {
+    "id": "FC0011",
+    "cat": "copper",
+    "name": "Ornate Paisley Bottle",
+    "price": null,
+    "images": [
+      "assets/products/copper/product-01.png"
+    ],
+    "colors": [],
+    "material": "Not specified in supplied catalogue",
+    "desc": "A decorative bottle with a dark ground, multicolour paisley artwork and a matching cap. Material, dimensions, finish, capacity, care details and selling price were not supplied in the reference catalogue.",
+    "story": {
+      "image reference": "Original supplied product photograph",
+      "verified visual description": "A decorative bottle with a dark ground, multicolour paisley artwork and a matching cap.",
+      "commercial details": "SKU, barcode, material, dimensions and selling price require confirmation from approved product records."
+    }
+  },
+  {
+    "id": "FC0012",
+    "cat": "copper",
+    "name": "Burgundy & Copper Gift Set",
+    "price": null,
+    "images": [
+      "assets/products/copper/product-02.png"
+    ],
+    "colors": [],
+    "material": "Not specified in supplied catalogue",
+    "desc": "A gift presentation featuring a burgundy bottle and tumblers with hammered copper-finish sections. Material, dimensions, finish, capacity, care details and selling price were not supplied in the reference catalogue.",
+    "story": {
+      "image reference": "Original supplied product photograph",
+      "verified visual description": "A gift presentation featuring a burgundy bottle and tumblers with hammered copper-finish sections.",
+      "commercial details": "SKU, barcode, material, dimensions and selling price require confirmation from approved product records."
+    }
+  },
+  {
+    "id": "FC0013",
+    "cat": "copper",
+    "name": "Hammered Bottle & Tumblers Set",
+    "price": null,
+    "images": [
+      "assets/products/copper/product-03.png"
+    ],
+    "colors": [],
+    "material": "Not specified in supplied catalogue",
+    "desc": "A bottle and two tumblers with a hammered circular texture. Material, dimensions, finish, capacity, care details and selling price were not supplied in the reference catalogue.",
+    "story": {
+      "image reference": "Original supplied product photograph",
+      "verified visual description": "A bottle and two tumblers with a hammered circular texture.",
+      "commercial details": "SKU, barcode, material, dimensions and selling price require confirmation from approved product records."
+    }
+  },
+  {
+    "id": "FC0014",
+    "cat": "copper",
+    "name": "Indian-Inspired Bottle Trio",
+    "price": null,
+    "images": [
+      "assets/products/copper/product-04.png"
+    ],
+    "colors": [],
+    "material": "Not specified in supplied catalogue",
+    "desc": "Three individually patterned bottles with copper-tone caps and bases. Material, dimensions, finish, capacity, care details and selling price were not supplied in the reference catalogue.",
+    "story": {
+      "image reference": "Original supplied product photograph",
+      "verified visual description": "Three individually patterned bottles with copper-tone caps and bases.",
+      "commercial details": "SKU, barcode, material, dimensions and selling price require confirmation from approved product records."
+    }
+  },
+  {
+    "id": "FC0015",
+    "cat": "copper",
+    "name": "Plain Copper-Finish Bottle",
+    "price": null,
+    "images": [
+      "assets/products/copper/product-05.png"
+    ],
+    "colors": [],
+    "material": "Not specified in supplied catalogue",
+    "desc": "A polished copper-finish bottle presented on an ornate tray. Material, dimensions, finish, capacity, care details and selling price were not supplied in the reference catalogue.",
+    "story": {
+      "image reference": "Original supplied product photograph",
+      "verified visual description": "A polished copper-finish bottle presented on an ornate tray.",
+      "commercial details": "SKU, barcode, material, dimensions and selling price require confirmation from approved product records."
+    }
+  },
+  {
+    "id": "FC-COPPER-06",
+    "cat": "copper",
+    "name": "Bottle & Tumbler Gift Set",
+    "price": null,
+    "images": [
+      "assets/products/copper/product-06.png"
+    ],
+    "colors": [],
+    "material": "Not specified in supplied catalogue",
+    "desc": "A bottle and two hammered-finish tumblers arranged in a dark gift box. Material, dimensions, finish, capacity, care details and selling price were not supplied in the reference catalogue.",
+    "story": {
+      "image reference": "Original supplied product photograph",
+      "verified visual description": "A bottle and two hammered-finish tumblers arranged in a dark gift box.",
+      "commercial details": "SKU, barcode, material, dimensions and selling price require confirmation from approved product records."
+    }
+  },
+  {
+    "id": "FC-COPPER-07",
+    "cat": "copper",
+    "name": "Botanical Floral Bottle",
+    "price": null,
+    "images": [
+      "assets/products/copper/product-07.png"
+    ],
+    "colors": [],
+    "material": "Not specified in supplied catalogue",
+    "desc": "An ivory bottle with blue, gold and botanical floral artwork. Material, dimensions, finish, capacity, care details and selling price were not supplied in the reference catalogue.",
+    "story": {
+      "image reference": "Original supplied product photograph",
+      "verified visual description": "An ivory bottle with blue, gold and botanical floral artwork.",
+      "commercial details": "SKU, barcode, material, dimensions and selling price require confirmation from approved product records."
+    }
+  },
+  {
+    "id": "FC-COPPER-08",
+    "cat": "copper",
+    "name": "Floral Bottle & Cups Set",
+    "price": null,
+    "images": [
+      "assets/products/copper/product-08.png"
+    ],
+    "colors": [],
+    "material": "Not specified in supplied catalogue",
+    "desc": "A bottle and two cups combining floral printed panels with hammered-finish sections. Material, dimensions, finish, capacity, care details and selling price were not supplied in the reference catalogue.",
+    "story": {
+      "image reference": "Original supplied product photograph",
+      "verified visual description": "A bottle and two cups combining floral printed panels with hammered-finish sections.",
+      "commercial details": "SKU, barcode, material, dimensions and selling price require confirmation from approved product records."
+    }
+  },
+  {
+    "id": "FC-COPPER-09",
+    "cat": "copper",
+    "name": "Ivory Botanical Bottle Set",
+    "price": null,
+    "images": [
+      "assets/products/copper/product-09.png"
+    ],
+    "colors": [],
+    "material": "Not specified in supplied catalogue",
+    "desc": "An ivory patterned bottle with two matching cups and copper-tone interiors. Material, dimensions, finish, capacity, care details and selling price were not supplied in the reference catalogue.",
+    "story": {
+      "image reference": "Original supplied product photograph",
+      "verified visual description": "An ivory patterned bottle with two matching cups and copper-tone interiors.",
+      "commercial details": "SKU, barcode, material, dimensions and selling price require confirmation from approved product records."
+    }
+  },
+  {
+    "id": "FC0022",
+    "cat": "jute",
+    "name": "Botanical Birdsong Jute Tote",
+    "price": null,
+    "images": [
+      "assets/products/jute/product-01.png"
+    ],
+    "colors": [],
+    "material": "Not specified in supplied catalogue",
+    "desc": "A natural-tone tote featuring a botanical bird illustration. Material, dimensions, finish, capacity, care details and selling price were not supplied in the reference catalogue.",
+    "story": {
+      "image reference": "Original supplied product photograph",
+      "verified visual description": "A natural-tone tote featuring a botanical bird illustration.",
+      "commercial details": "SKU, barcode, material, dimensions and selling price require confirmation from approved product records."
+    }
+  },
+  {
+    "id": "FC0023",
+    "cat": "jute",
+    "name": "Botanical Portrait Jute Tote",
+    "price": null,
+    "images": [
+      "assets/products/jute/product-02.png"
+    ],
+    "colors": [],
+    "material": "Not specified in supplied catalogue",
+    "desc": "A tote featuring a colourful botanical portrait illustration. Material, dimensions, finish, capacity, care details and selling price were not supplied in the reference catalogue.",
+    "story": {
+      "image reference": "Original supplied product photograph",
+      "verified visual description": "A tote featuring a colourful botanical portrait illustration.",
+      "commercial details": "SKU, barcode, material, dimensions and selling price require confirmation from approved product records."
+    }
+  },
+  {
+    "id": "FC0024",
+    "cat": "jute",
+    "name": "Colourful Bird Garden Jute Tote",
+    "price": null,
+    "images": [
+      "assets/products/jute/product-03.png"
+    ],
+    "colors": [],
+    "material": "Not specified in supplied catalogue",
+    "desc": "A tote featuring a colourful bird-garden illustration. Material, dimensions, finish, capacity, care details and selling price were not supplied in the reference catalogue.",
+    "story": {
+      "image reference": "Original supplied product photograph",
+      "verified visual description": "A tote featuring a colourful bird-garden illustration.",
+      "commercial details": "SKU, barcode, material, dimensions and selling price require confirmation from approved product records."
+    }
+  },
+  {
+    "id": "FC0025",
+    "cat": "jute",
+    "name": "Jungle Leopard Jute Tote",
+    "price": null,
+    "images": [
+      "assets/products/jute/product-04.png"
+    ],
+    "colors": [],
+    "material": "Not specified in supplied catalogue",
+    "desc": "A tote featuring a bold jungle leopard illustration. Material, dimensions, finish, capacity, care details and selling price were not supplied in the reference catalogue.",
+    "story": {
+      "image reference": "Original supplied product photograph",
+      "verified visual description": "A tote featuring a bold jungle leopard illustration.",
+      "commercial details": "SKU, barcode, material, dimensions and selling price require confirmation from approved product records."
+    }
+  },
+  {
+    "id": "FC0026",
+    "cat": "jute",
+    "name": "Meditating Woman Tote Bag in Nature",
+    "price": null,
+    "images": [
+      "assets/products/jute/product-05.png"
+    ],
+    "colors": [],
+    "material": "Not specified in supplied catalogue",
+    "desc": "A tote featuring a meditating-woman illustration in a nature-inspired scene. Material, dimensions, finish, capacity, care details and selling price were not supplied in the reference catalogue.",
+    "story": {
+      "image reference": "Original supplied product photograph",
+      "verified visual description": "A tote featuring a meditating-woman illustration in a nature-inspired scene.",
+      "commercial details": "SKU, barcode, material, dimensions and selling price require confirmation from approved product records."
+    }
+  },
+  {
+    "id": "FC0027",
+    "cat": "jute",
+    "name": "Tulip-Patterned Jute Tote Bag",
+    "price": null,
+    "images": [
+      "assets/products/jute/product-06.png"
+    ],
+    "colors": [],
+    "material": "Not specified in supplied catalogue",
+    "desc": "A tote featuring an all-over tulip pattern. Material, dimensions, finish, capacity, care details and selling price were not supplied in the reference catalogue.",
+    "story": {
+      "image reference": "Original supplied product photograph",
+      "verified visual description": "A tote featuring an all-over tulip pattern.",
+      "commercial details": "SKU, barcode, material, dimensions and selling price require confirmation from approved product records."
+    }
+  },
+  {
+    "id": "FC-JUTE-07",
+    "cat": "jute",
+    "name": "Vibrant Madhubani-Inspired Pink Tote",
+    "price": null,
+    "images": [
+      "assets/products/jute/product-07.png"
+    ],
+    "colors": [],
+    "material": "Not specified in supplied catalogue",
+    "desc": "A bright pink tote featuring a colourful folk-art-inspired panel. Material, dimensions, finish, capacity, care details and selling price were not supplied in the reference catalogue.",
+    "story": {
+      "image reference": "Original supplied product photograph",
+      "verified visual description": "A bright pink tote featuring a colourful folk-art-inspired panel.",
+      "commercial details": "SKU, barcode, material, dimensions and selling price require confirmation from approved product records."
+    }
+  },
+  {
+    "id": "FC-JUTE-08",
+    "cat": "jute",
+    "name": "Vibrant Tropical Floral Jute Tote",
+    "price": null,
+    "images": [
+      "assets/products/jute/product-08.png"
+    ],
+    "colors": [],
+    "material": "Not specified in supplied catalogue",
+    "desc": "A tote featuring a vibrant tropical floral illustration. Material, dimensions, finish, capacity, care details and selling price were not supplied in the reference catalogue.",
+    "story": {
+      "image reference": "Original supplied product photograph",
+      "verified visual description": "A tote featuring a vibrant tropical floral illustration.",
+      "commercial details": "SKU, barcode, material, dimensions and selling price require confirmation from approved product records."
+    }
+  },
+  {
+    "id": "FC0016",
+    "cat": "marquetry",
+    "name": "Indian Classical Dances Wood Marquetry",
+    "price": null,
+    "images": [
+      "assets/products/marquetry/product-01.png"
+    ],
+    "colors": [],
+    "material": "Not specified in supplied catalogue",
+    "desc": "A framed wood-marquetry artwork depicting Indian classical dance forms. Material, dimensions, finish, capacity, care details and selling price were not supplied in the reference catalogue.",
+    "story": {
+      "image reference": "Original supplied product photograph",
+      "verified visual description": "A framed wood-marquetry artwork depicting Indian classical dance forms.",
+      "commercial details": "SKU, barcode, material, dimensions and selling price require confirmation from approved product records."
+    }
+  },
+  {
+    "id": "FC0017",
+    "cat": "marquetry",
+    "name": "Elephant Motif Wood Marquetry",
+    "price": null,
+    "images": [
+      "assets/products/marquetry/product-02.png"
+    ],
+    "colors": [],
+    "material": "Not specified in supplied catalogue",
+    "desc": "A framed wood-marquetry artwork featuring an elephant motif. Material, dimensions, finish, capacity, care details and selling price were not supplied in the reference catalogue.",
+    "story": {
+      "image reference": "Original supplied product photograph",
+      "verified visual description": "A framed wood-marquetry artwork featuring an elephant motif.",
+      "commercial details": "SKU, barcode, material, dimensions and selling price require confirmation from approved product records."
+    }
+  },
+  {
+    "id": "FC0018",
+    "cat": "marquetry",
+    "name": "New Delhi Heritage Wood Marquetry",
+    "price": null,
+    "images": [
+      "assets/products/marquetry/product-03.png"
+    ],
+    "colors": [],
+    "material": "Not specified in supplied catalogue",
+    "desc": "A framed wood-marquetry artwork featuring a New Delhi heritage scene. Material, dimensions, finish, capacity, care details and selling price were not supplied in the reference catalogue.",
+    "story": {
+      "image reference": "Original supplied product photograph",
+      "verified visual description": "A framed wood-marquetry artwork featuring a New Delhi heritage scene.",
+      "commercial details": "SKU, barcode, material, dimensions and selling price require confirmation from approved product records."
+    }
+  },
+  {
+    "id": "FC0019",
+    "cat": "marquetry",
+    "name": "Lakshmi Ganesha Saraswati Wood Marquetry",
+    "price": null,
+    "images": [
+      "assets/products/marquetry/product-04.png"
+    ],
+    "colors": [],
+    "material": "Not specified in supplied catalogue",
+    "desc": "A framed wood-marquetry artwork depicting Lakshmi, Ganesha and Saraswati. Material, dimensions, finish, capacity, care details and selling price were not supplied in the reference catalogue.",
+    "story": {
+      "image reference": "Original supplied product photograph",
+      "verified visual description": "A framed wood-marquetry artwork depicting Lakshmi, Ganesha and Saraswati.",
+      "commercial details": "SKU, barcode, material, dimensions and selling price require confirmation from approved product records."
+    }
+  },
+  {
+    "id": "FC0020",
+    "cat": "marquetry",
+    "name": "Save Tiger Wood Marquetry",
+    "price": null,
+    "images": [
+      "assets/products/marquetry/product-05.png"
+    ],
+    "colors": [],
+    "material": "Not specified in supplied catalogue",
+    "desc": "A framed wood-marquetry artwork featuring a tiger and a conservation-themed message. Material, dimensions, finish, capacity, care details and selling price were not supplied in the reference catalogue.",
+    "story": {
+      "image reference": "Original supplied product photograph",
+      "verified visual description": "A framed wood-marquetry artwork featuring a tiger and a conservation-themed message.",
+      "commercial details": "SKU, barcode, material, dimensions and selling price require confirmation from approved product records."
+    }
+  },
+  {
+    "id": "FC0021",
+    "cat": "marquetry",
+    "name": "Taj Mahal Wood Marquetry",
+    "price": null,
+    "images": [
+      "assets/products/marquetry/product-06.png"
+    ],
+    "colors": [],
+    "material": "Not specified in supplied catalogue",
+    "desc": "A framed wood-marquetry artwork featuring the Taj Mahal. Material, dimensions, finish, capacity, care details and selling price were not supplied in the reference catalogue.",
+    "story": {
+      "image reference": "Original supplied product photograph",
+      "verified visual description": "A framed wood-marquetry artwork featuring the Taj Mahal.",
+      "commercial details": "SKU, barcode, material, dimensions and selling price require confirmation from approved product records."
+    }
+  },
+  {
+    "id": "FC0028",
+    "cat": "pillows",
+    "name": "Blush Pink and Black Ergonomic Travel Neck Pillow",
+    "price": null,
+    "images": [
+      "assets/products/pillows/product-01.png"
+    ],
+    "colors": [],
+    "material": "Not specified in supplied catalogue",
+    "desc": "A two-tone blush-pink and black ergonomic travel neck pillow. Material, dimensions, finish, capacity, care details and selling price were not supplied in the reference catalogue.",
+    "story": {
+      "image reference": "Original supplied product photograph",
+      "verified visual description": "A two-tone blush-pink and black ergonomic travel neck pillow.",
+      "commercial details": "SKU, barcode, material, dimensions and selling price require confirmation from approved product records."
+    }
+  },
+  {
+    "id": "FC0029",
+    "cat": "pillows",
+    "name": "Cyan Blue U-Shaped Travel Neck Pillow",
+    "price": null,
+    "images": [
+      "assets/products/pillows/product-02.png"
+    ],
+    "colors": [],
+    "material": "Not specified in supplied catalogue",
+    "desc": "A cyan-blue U-shaped travel neck pillow. Material, dimensions, finish, capacity, care details and selling price were not supplied in the reference catalogue.",
+    "story": {
+      "image reference": "Original supplied product photograph",
+      "verified visual description": "A cyan-blue U-shaped travel neck pillow.",
+      "commercial details": "SKU, barcode, material, dimensions and selling price require confirmation from approved product records."
+    }
+  },
+  {
+    "id": "FC0030",
+    "cat": "pillows",
+    "name": "Slate Blue and Black Ergonomic Travel Neck Pillow",
+    "price": null,
+    "images": [
+      "assets/products/pillows/product-03.png"
+    ],
+    "colors": [],
+    "material": "Not specified in supplied catalogue",
+    "desc": "A slate-blue and black ergonomic travel neck pillow. Material, dimensions, finish, capacity, care details and selling price were not supplied in the reference catalogue.",
+    "story": {
+      "image reference": "Original supplied product photograph",
+      "verified visual description": "A slate-blue and black ergonomic travel neck pillow.",
+      "commercial details": "SKU, barcode, material, dimensions and selling price require confirmation from approved product records."
+    }
+  },
+  {
+    "id": "FC-PILLOW-04",
+    "cat": "pillows",
+    "name": "Royal Blue Travel Neck Pillow",
+    "price": null,
+    "images": [
+      "assets/products/pillows/product-04.png"
+    ],
+    "colors": [],
+    "material": "Not specified in supplied catalogue",
+    "desc": "A royal-blue travel neck pillow. Material, dimensions, finish, capacity, care details and selling price were not supplied in the reference catalogue.",
+    "story": {
+      "image reference": "Original supplied product photograph",
+      "verified visual description": "A royal-blue travel neck pillow.",
+      "commercial details": "SKU, barcode, material, dimensions and selling price require confirmation from approved product records."
+    }
+  },
+  {
+    "id": "FC-PILLOW-05",
+    "cat": "pillows",
+    "name": "Black and Grey Ergonomic Travel Neck Pillow",
+    "price": null,
+    "images": [
+      "assets/products/pillows/product-05.png"
+    ],
+    "colors": [],
+    "material": "Not specified in supplied catalogue",
+    "desc": "A black and grey ergonomic travel neck pillow. Material, dimensions, finish, capacity, care details and selling price were not supplied in the reference catalogue.",
+    "story": {
+      "image reference": "Original supplied product photograph",
+      "verified visual description": "A black and grey ergonomic travel neck pillow.",
+      "commercial details": "SKU, barcode, material, dimensions and selling price require confirmation from approved product records."
+    }
+  },
+  {
+    "id": "FC-PILLOW-06",
+    "cat": "pillows",
+    "name": "Travel Comfort Neck Pillow Lifestyle Display",
+    "price": null,
+    "images": [
+      "assets/products/pillows/product-06.png"
+    ],
+    "colors": [],
+    "material": "Not specified in supplied catalogue",
+    "desc": "A lifestyle display of a travel neck pillow. Material, dimensions, finish, capacity, care details and selling price were not supplied in the reference catalogue.",
+    "story": {
+      "image reference": "Original supplied product photograph",
+      "verified visual description": "A lifestyle display of a travel neck pillow.",
+      "commercial details": "SKU, barcode, material, dimensions and selling price require confirmation from approved product records."
+    }
+  }
 ];
 
 /* ---------- state ---------- */
@@ -3093,16 +4438,7 @@ let SAVED_ADDRESS = null;
 let ORDERS = [];
 let RECENTLY_VIEWED = [];
 
-/* ---------- deterministic mock stock (admin would manage this in a real backend) ---------- */
-const _stockCache = {};
-function stockFor(id){
-  if(_stockCache[id]!==undefined) return _stockCache[id];
-  let h = 0;
-  for(let i=0;i<id.length;i++) h = (h*31 + id.charCodeAt(i)) % 97;
-  const stock = h % 12; // 0-11, some will read "out of stock" / "low stock"
-  _stockCache[id] = stock;
-  return stock;
-}
+/* Inventory management is intentionally deferred; no mock stock is displayed. */
 
 /* ---------- coupons (demo) ---------- */
 const COUPONS = {FOREST10:{pct:0.10,label:'10% off'}, WELCOME5:{pct:0.05,label:'5% off'}};
@@ -3179,125 +4515,208 @@ function showToast(msg){
 }
 
 /* ---------- money ---------- */
-const fmt = n => '₹' + n.toLocaleString('en-IN');
+const fmt = n => '₹' + Number(n).toLocaleString('en-IN');
+const priceText = p => (p && p.price != null && p.price !== '' && Number.isFinite(Number(p.price))) ? fmt(p.price) : 'Price on request';
+
+
+/* ---------- guest cart / wishlist persistence ---------- */
+const FC_GUEST_CART_KEY = 'fc:guest-cart:v1';
+const FC_GUEST_WISHLIST_KEY = 'fc:guest-wishlist:v1';
+
+function fcReadGuest(key){
+  try {
+    const value = localStorage.getItem(key);
+    const parsed = value ? JSON.parse(value) : [];
+    return Array.isArray(parsed) ? parsed : [];
+  } catch(e) {
+    console.warn('Forest Craft guest storage read failed:', e);
+    return [];
+  }
+}
+function fcWriteGuest(key, value){
+  try { localStorage.setItem(key, JSON.stringify(value)); }
+  catch(e) { console.warn('Forest Craft guest storage write failed:', e); }
+}
+function fcProductCard(product, extra = {}){
+  return {
+    id: product.id, name: product.name, price: Number(product.price || 0),
+    image: product.images?.[0] || '', cat: product.cat || '',
+    ...extra
+  };
+}
+function fcLoadGuestState(){
+  CART = fcReadGuest(FC_GUEST_CART_KEY).map(row => {
+    const p = PRODUCTS.find(item => item.id === row.id);
+    return p ? fcProductCard(p, {
+      color: row.color || p.colors?.[0] || '',
+      qty: Math.max(1, Number(row.qty) || 1)
+    }) : null;
+  }).filter(Boolean);
+  WISHLIST = fcReadGuest(FC_GUEST_WISHLIST_KEY).map(row => {
+    const p = PRODUCTS.find(item => item.id === row.id);
+    return p ? fcProductCard(p) : null;
+  }).filter(Boolean);
+  renderCounts(); renderCart(); renderWishlist(); renderProductGrid();
+}
+function fcPersistGuestState(){
+  fcWriteGuest(FC_GUEST_CART_KEY, CART.map(({id,color,qty}) => ({id,color,qty})));
+  fcWriteGuest(FC_GUEST_WISHLIST_KEY, WISHLIST.map(({id}) => ({id})));
+}
+async function fcSyncGuestStateToAccount(){
+  if(!USER || !fcSupabase) return;
+  const guestCart = fcReadGuest(FC_GUEST_CART_KEY);
+  const guestWishlist = fcReadGuest(FC_GUEST_WISHLIST_KEY);
+  try {
+    // Merge quantities into the signed-in customer's existing cart; never wipe cloud rows.
+    for (const item of guestCart) {
+      const product = PRODUCTS.find(p => p.id === item.id);
+      if(!product) continue;
+      const color = item.color || product.colors?.[0] || '';
+      const { data: existing, error: readError } = await fcSupabase
+        .from('cart_items').select('quantity')
+        .eq('user_id', USER.id).eq('product_id', item.id).eq('color', color).maybeSingle();
+      if(readError) throw readError;
+      if(existing) {
+        const { error } = await fcSupabase.from('cart_items')
+          .update({quantity: Math.max(1, Number(existing.quantity)||1) + Math.max(1, Number(item.qty)||1)})
+          .eq('user_id', USER.id).eq('product_id', item.id).eq('color', color);
+        if(error) throw error;
+      } else {
+        const { error } = await fcSupabase.from('cart_items').insert({
+          user_id: USER.id, product_id: item.id, color,
+          quantity: Math.max(1, Number(item.qty)||1)
+        });
+        if(error) throw error;
+      }
+    }
+    for (const item of guestWishlist) {
+      if(!PRODUCTS.some(p => p.id === item.id)) continue;
+      const { error } = await fcSupabase.from('wishlist_items')
+        .insert({user_id: USER.id, product_id: item.id});
+      if(error && error.code !== '23505') throw error;
+    }
+    // Clear guest copies only after every merge operation succeeds.
+    localStorage.removeItem(FC_GUEST_CART_KEY);
+    localStorage.removeItem(FC_GUEST_WISHLIST_KEY);
+  } catch(error) {
+    console.error('Guest shopping sync failed; guest copy retained for retry:', error);
+    showToast('Your saved bag is kept on this device. Account sync will retry after sign-in.');
+  }
+}
 
 /* ---------- cart logic ---------- */
 
 async function loadCloudCart(){
   if(!USER){
-    CART = [];
+    fcLoadGuestState();
+    return;
+  }
+  try{
+    const { data, error } = await fcSupabase
+      .from('cart_items')
+      .select('product_id, color, quantity, created_at')
+      .eq('user_id', USER.id)
+      .order('created_at', { ascending: true });
+    if(error) throw error;
+
+    CART = (data || []).map(row => {
+      const product = PRODUCTS.find(p => p.id === row.product_id);
+      if(!product) return null;
+      return {
+        id: product.id,
+        name: product.name,
+        price: product.price,
+        image: product.images?.[0] || '',
+        color: row.color || (product.colors?.[0] || ''),
+        cat: product.cat,
+        qty: Math.max(1, Number(row.quantity) || 1)
+      };
+    }).filter(Boolean);
     renderCounts();
     renderCart();
-    return;
-  }
-
-  const { data, error } = await fcSupabase
-    .from('cart_items')
-    .select('product_id, color, quantity, created_at')
-    .eq('user_id', USER.id)
-    .order('created_at', { ascending: true });
-
-  if(error){
+  }catch(error){
     console.error('Cart load error:', error);
-    showToast('Could not load your bag');
-    return;
+    showToast('Could not load your bag. Please try again.');
   }
-
-  CART = data.map(row => {
-    const product = PRODUCTS.find(p => p.id === row.product_id);
-
-    if(!product) return null;
-
-    return {
-      id: product.id,
-      name: product.name,
-      price: product.price,
-      image: product.images[0],
-      color: row.color || product.colors[0],
-      cat: product.cat,
-      qty: row.quantity
-    };
-  }).filter(Boolean);
-
-  renderCounts();
-  renderCart();
 }
 
 
 async function addToCart(product, color, qty){
+  if(!product || product.price == null || !Number.isFinite(Number(product.price))){
+    showToast('Pricing is being confirmed for this piece. Please enquire before ordering.');
+    return false;
+  }
   if(!USER){
-    showToast('Please log in to add items to your bag');
-    openAuthModal();
-    return;
+    qty = Math.max(1, Number(qty) || 1);
+    const guestColor = color || (Array.isArray(product.colors) && product.colors[0]) || '';
+    const guestExisting = CART.find(c => c.id === product.id && (c.color || '') === guestColor);
+    if(guestExisting) guestExisting.qty += qty;
+    else CART.push(fcProductCard(product, {color: guestColor, qty}));
+    fcPersistGuestState();
+    renderCounts(); renderCart();
+    showToast(product.name + ' added to your bag');
+    return true;
+  }
+  if(!fcSupabase){
+    showToast('Shopping is temporarily unavailable. Please try again.');
+    return false;
   }
 
-  qty = qty || 1;
+  qty = Math.max(1, Number(qty) || 1);
+  const selectedColor = color || (Array.isArray(product.colors) && product.colors[0]) || '';
+  const existing = CART.find(c => c.id === product.id && (c.color || '') === selectedColor);
 
-  const selectedColor = color || product.colors[0];
-
-  const existing = CART.find(
-    c => c.id === product.id && c.color === selectedColor
-  );
-
-  if(existing){
-
-    const newQty = existing.qty + qty;
-
-    const { error } = await fcSupabase
-      .from('cart_items')
-      .update({
-        quantity: newQty
-      })
-      .eq('user_id', USER.id)
-      .eq('product_id', product.id)
-      .eq('color', selectedColor);
-
-    if(error){
-      console.error('Cart update error:', error);
-      showToast('Could not update your bag');
-      return;
-    }
-
-    existing.qty = newQty;
-
-  } else {
-
-    const { error } = await fcSupabase
-      .from('cart_items')
-      .insert({
-        user_id: USER.id,
-        product_id: product.id,
+  try{
+    if(existing){
+      const newQty = Number(existing.qty || 0) + qty;
+      const { error } = await fcSupabase
+        .from('cart_items')
+        .update({ quantity: newQty })
+        .eq('user_id', USER.id)
+        .eq('product_id', product.id)
+        .eq('color', selectedColor);
+      if(error) throw error;
+      existing.qty = newQty;
+    }else{
+      const { error } = await fcSupabase
+        .from('cart_items')
+        .insert({
+          user_id: USER.id,
+          product_id: product.id,
+          color: selectedColor,
+          quantity: qty
+        });
+      if(error) throw error;
+      CART.push({
+        id: product.id,
+        name: product.name,
+        price: Number(product.price),
+        image: product.images?.[0] || '',
         color: selectedColor,
-        quantity: qty
+        cat: product.cat,
+        qty
       });
-
-    if(error){
-      console.error('Cart insert error:', error);
-      showToast('Could not add item to your bag');
-      return;
     }
-
-    CART.push({
-      id: product.id,
-      name: product.name,
-      price: product.price,
-      image: product.images[0],
-      color: selectedColor,
-      cat: product.cat,
-      qty: qty
-    });
+    renderCounts();
+    renderCart();
+    showToast(product.name + ' added to your bag');
+    return true;
+  }catch(error){
+    console.error('Cart add/update error:', error);
+    showToast(error.code === '42501'
+      ? 'Your account cannot update the bag. Please check Supabase permissions.'
+      : 'Could not add item to your bag. Please try again.');
+    return false;
   }
-
-  renderCounts();
-  renderCart();
-
-  showToast(product.name + ' added to your bag');
 }
 
 
 async function removeFromCart(id, color){
-
-  if(!USER) return;
+  if(!USER){
+    CART = CART.filter(c => !(c.id === id && c.color === color));
+    fcPersistGuestState(); renderCounts(); renderCart();
+    return;
+  }
 
   const { error } = await fcSupabase
     .from('cart_items')
@@ -3375,32 +4794,23 @@ function confirmCartAction(){
 }
   
 async function moveCartToWishlist(id, color){
-  if(!USER){
-    showToast('Please log in first');
-    openAuth();
-    return;
-  }
-
   const product = PRODUCTS.find(p => p.id === id);
-
   if(!product){
     showToast('Product not found');
     return;
   }
-
+  if(!USER){
+    if(!WISHLIST.some(w => w.id === product.id)) WISHLIST.push(fcProductCard(product));
+    CART = CART.filter(c => !(c.id === id && c.color === color));
+    fcPersistGuestState(); renderCounts(); renderWishlist(); renderCart();
+    showToast(product.name + ' moved to your wishlist');
+    return;
+  }
   try{
     const { error: wishlistError } = await fcSupabase
       .from('wishlist_items')
-      .insert({
-        user_id: USER.id,
-        product_id: product.id
-      });
-
-    if(wishlistError && wishlistError.code !== '23505'){
-      console.error('Wishlist error:', wishlistError);
-      showToast('Could not move to wishlist');
-      return;
-    }
+      .insert({ user_id: USER.id, product_id: product.id });
+    if(wishlistError && wishlistError.code !== '23505') throw wishlistError;
 
     const { error: cartError } = await fcSupabase
       .from('cart_items')
@@ -3408,34 +4818,20 @@ async function moveCartToWishlist(id, color){
       .eq('user_id', USER.id)
       .eq('product_id', id)
       .eq('color', color);
+    if(cartError) throw cartError;
 
-    if(cartError){
-      console.error('Cart removal error:', cartError);
-      showToast('Could not remove item from bag');
-      return;
-    }
-
-    CART = CART.filter(
-      c => !(c.id === id && c.color === color)
-    );
-
+    CART = CART.filter(c => !(c.id === id && c.color === color));
     await loadCloudWishlist();
-
     renderCounts();
     renderCart();
-
     showToast(product.name + ' moved to your wishlist');
-
   }catch(error){
     console.error('Move to wishlist error:', error);
-    showToast('Something went wrong');
+    showToast('Could not move item. Please try again.');
   }
 }
 
 async function changeQty(id, color, delta){
-
-  if(!USER) return;
-
   const row = CART.find(
     c => c.id === id && c.color === color
   );
@@ -3446,6 +4842,11 @@ async function changeQty(id, color, delta){
 
   if(newQty <= 0){
     await removeFromCart(id, color);
+    return;
+  }
+  if(!USER){
+    row.qty = newQty;
+    fcPersistGuestState(); renderCounts(); renderCart();
     return;
   }
 
@@ -3482,97 +4883,87 @@ function cartSubtotal(){
 
 async function loadCloudWishlist(){
   if(!USER){
-    WISHLIST = [];
+    fcLoadGuestState();
+    return;
+  }
+  try{
+    const { data, error } = await fcSupabase
+      .from('wishlist_items')
+      .select('product_id, created_at')
+      .eq('user_id', USER.id)
+      .order('created_at', { ascending: true });
+    if(error) throw error;
+
+    WISHLIST = (data || [])
+      .map(row => PRODUCTS.find(p => p.id === row.product_id))
+      .filter(Boolean)
+      .map(p => ({
+        id: p.id,
+        name: p.name,
+        price: p.price,
+        image: p.images?.[0] || '',
+        cat: p.cat
+      }));
     renderCounts();
     renderWishlist();
     renderProductGrid();
-    return;
-  }
-
-  const { data, error } = await fcSupabase
-    .from('wishlist_items')
-    .select('product_id, created_at')
-    .eq('user_id', USER.id)
-    .order('created_at', { ascending: true });
-
-  if(error){
+  }catch(error){
     console.error('Wishlist load error:', error);
-    showToast('Could not load wishlist');
-    return;
+    showToast('Could not load wishlist. Please try again.');
   }
-
-  WISHLIST = data
-    .map(row => PRODUCTS.find(p => p.id === row.product_id))
-    .filter(Boolean)
-    .map(p => ({
-      id: p.id,
-      name: p.name,
-      price: p.price,
-      image: p.images[0],
-      cat: p.cat
-    }));
-
-  renderCounts();
-  renderWishlist();
-  renderProductGrid();
 }
 
 
 async function toggleWishlist(product){
+  if(!product) return false;
   if(!USER){
-    showToast('Please log in to save your wishlist');
-    openAuthModal();
-    return;
+    const alreadySavedGuest = WISHLIST.some(w => w.id === product.id);
+    WISHLIST = alreadySavedGuest
+      ? WISHLIST.filter(w => w.id !== product.id)
+      : [...WISHLIST, fcProductCard(product)];
+    fcPersistGuestState();
+    renderCounts(); renderWishlist(); renderProductGrid();
+    showToast(alreadySavedGuest ? 'Removed from wishlist' : 'Added to wishlist');
+    return true;
   }
-
   const alreadySaved = WISHLIST.some(w => w.id === product.id);
-
-  if(alreadySaved){
-
-    const { error } = await fcSupabase
-      .from('wishlist_items')
-      .delete()
-      .eq('user_id', USER.id)
-      .eq('product_id', product.id);
-
-    if(error){
-      console.error('Wishlist remove error:', error);
-      showToast('Could not remove from wishlist');
-      return;
+  try{
+    if(alreadySaved){
+      const { error } = await fcSupabase
+        .from('wishlist_items')
+        .delete()
+        .eq('user_id', USER.id)
+        .eq('product_id', product.id);
+      if(error) throw error;
+      WISHLIST = WISHLIST.filter(w => w.id !== product.id);
+      showToast('Removed from wishlist');
+    }else{
+      const { error } = await fcSupabase
+        .from('wishlist_items')
+        .insert({ user_id: USER.id, product_id: product.id });
+      if(error && error.code !== '23505') throw error;
+      if(!alreadySaved){
+        WISHLIST.push({
+          id: product.id,
+          name: product.name,
+          price: product.price,
+          image: product.images?.[0] || '',
+          cat: product.cat
+        });
+      }
+      showToast('Added to wishlist');
     }
-
-    WISHLIST = WISHLIST.filter(w => w.id !== product.id);
-    showToast('Removed from wishlist');
-
-  } else {
-
-    const { error } = await fcSupabase
-      .from('wishlist_items')
-      .insert({
-        user_id: USER.id,
-        product_id: product.id
-      });
-
-    if(error){
-      console.error('Wishlist add error:', error);
-      showToast('Could not add to wishlist');
-      return;
-    }
-
-    WISHLIST.push({
-      id: product.id,
-      name: product.name,
-      price: product.price,
-      image: product.images[0],
-      cat: product.cat
-    });
-
-    showToast('Added to wishlist');
+    renderCounts();
+    renderWishlist();
+    renderProductGrid();
+    return true;
+  }catch(error){
+    console.error('Wishlist update error:', error);
+    showToast(error.code === '42501'
+      ? 'Your account cannot update the wishlist. Please check Supabase permissions.'
+      : 'Could not update wishlist. Please try again.');
+    return false;
   }
-
-  renderCounts();
-  renderWishlist();
-  renderProductGrid();
 }
 
 
@@ -3649,7 +5040,7 @@ function renderCraftRail(){
     <div class="cs-step" style="display:flex;flex-direction:column;justify-content:center;">
       <div class="stepnum">06</div>
       <h4 style="margin-top:16px;">Shop</h4>
-      <p>${p.name} — ${fmt(p.price)}</p>
+      <p>${p.name} — ${priceText(p)}</p>
       <button class="btn btn-light" style="margin-top:16px;width:fit-content;" onclick="openQuickView('${p.id}')">View Piece</button>
     </div>
   `;
@@ -3683,22 +5074,19 @@ function renderProductGrid(){
 
   const grid = document.getElementById('productGrid');
   grid.innerHTML = list.length ? list.map(p=>{
-    const stock = stockFor(p.id);
-    const out = stock<=0;
     return `
-    <div class="product-card" onclick="${out?'':`openQuickView('${p.id}')`}" style="${out?'opacity:.55;':''}">
+    <div class="product-card" onclick="openQuickView('${p.id}')">
       <div class="thumb">
         <img src="${p.images[0]}" alt="${p.name}" loading="lazy">
         <button class="wish-btn ${isWishlisted(p.id)?'active':''}" onclick="event.stopPropagation(); toggleWishlist(PRODUCTS.find(x=>x.id==='${p.id}'))" aria-label="Wishlist" data-cursor="SAVE">
           <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.35-9.5-8.8C1 8.5 2.7 5 6.2 5c2 0 3.4 1.1 4.3 2.4C11.4 6.1 12.8 5 14.8 5c3.5 0 5.2 3.5 3.7 7.2C19 16.65 12 21 12 21z"/></svg>
         </button>
-        ${out ? `<span class="stock-badge out">Out of Stock</span>` : (stock<=5 ? `<span class="stock-badge">Only ${stock} left</span>` : '')}
-        ${out ? '' : `<button class="quickadd-btn" onclick="event.stopPropagation(); addToCart(PRODUCTS.find(x=>x.id==='${p.id}'), '${p.colors[0]}', 1)">Quick Add</button>`}
+        ${p.price != null && Number.isFinite(Number(p.price)) ? `<button class="quickadd-btn" onclick="event.stopPropagation(); addToCart(PRODUCTS.find(x=>x.id==='${p.id}'), '${p.colors[0] || ''}', 1)">Quick Add</button>` : `<span class="quickadd-btn fc-price-pending" aria-label="Price on request">Price on request</span>`}
       </div>
       <div class="info">
         <div class="cat">${CATEGORIES.find(c=>c.id===p.cat).short}</div>
         <div class="name">${p.name}</div>
-        <div class="price">${fmt(p.price)}</div>
+        <div class="price">${priceText(p)}</div>
       </div>
     </div>
   `;}).join('') : `<div style="grid-column:1/-1; text-align:center; padding:60px 20px; color:var(--stone);">No pieces match these filters yet — try widening your search.</div>`;
@@ -3713,7 +5101,11 @@ function openQuickView(id){
   renderQuickView();
   document.getElementById('qvOverlay').classList.add('open');
 }
-function closeQuickView(){ document.getElementById('qvOverlay').classList.remove('open'); }
+function closeQuickView(){
+  const overlay=document.getElementById('qvOverlay');
+  if(overlay) overlay.classList.remove('open');
+  document.body.classList.remove('modal-open');
+}
 function renderQuickView(){
   const p = qvProduct;
   const related = PRODUCTS.filter(x=>x.cat===p.cat && x.id!==p.id).slice(0,3);
@@ -3725,20 +5117,22 @@ function renderQuickView(){
     <div class="qv-info">
       <div class="cat">${CATEGORIES.find(c=>c.id===p.cat).short}</div>
       <h2>${p.name}</h2>
-      <div class="price">${fmt(p.price)}</div>
-      ${(()=>{const s=stockFor(p.id); return s<=0 ? `<div style="font-size:11.5px;color:var(--coral-deep);margin-bottom:10px;text-transform:uppercase;letter-spacing:.06em;">Out of stock</div>` : s<=5 ? `<div style="font-size:11.5px;color:var(--gold);margin-bottom:10px;text-transform:uppercase;letter-spacing:.06em;">Only ${s} left</div>` : '';})()}
-      <div style="font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--stone);margin-bottom:6px;">Colour</div>
-      <div class="color-swatches">${p.colors.map((c,i)=>`<span class="swatch ${i===qvColorIdx?'active':''}" style="background:${c}" onclick="qvColorIdx=${i};renderQuickView()"></span>`).join('')}</div>
-      <div style="display:flex;align-items:center;gap:16px;">
+      <div class="price">${priceText(p)}</div>
+
+      ${p.colors && p.colors.length ? `<div style="font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--stone);margin-bottom:6px;">Colour</div>
+      <div class="color-swatches">${p.colors.map((c,i)=>`<span class="swatch ${i===qvColorIdx?'active':''}" style="background:${c}" onclick="qvColorIdx=${i};renderQuickView()"></span>`).join('')}</div>` : ''}
+      ${p.price != null && Number.isFinite(Number(p.price)) ? `<div style="display:flex;align-items:center;gap:16px;">
         <div class="qty-stepper">
           <button onclick="qvQty=Math.max(1,qvQty-1);renderQuickView()">−</button>
           <span>${qvQty}</span>
           <button onclick="qvQty++;renderQuickView()">+</button>
         </div>
-      </div>
+      </div>` : ''}
       <div class="qv-actions">
-        <button class="btn btn-solid" ${stockFor(p.id)<=0?'disabled':''} onclick="addToCart(qvProduct, qvProduct.colors[qvColorIdx], qvQty)">Add to Cart</button>
-        <button class="btn btn-dark" ${stockFor(p.id)<=0?'disabled':''} onclick="addToCart(qvProduct, qvProduct.colors[qvColorIdx], qvQty); closeQuickView(); openCheckout();">Buy Now</button>
+        ${p.price != null && Number.isFinite(Number(p.price)) ? `
+          <button class="btn btn-solid" onclick="addToCart(qvProduct, qvProduct.colors[qvColorIdx] || '', qvQty)">Add to Cart</button>
+          <button class="btn btn-dark" onclick="addToCart(qvProduct, qvProduct.colors[qvColorIdx] || '', qvQty); closeQuickView(); openCheckout();">Buy Now</button>
+        ` : `<div class="fc-price-notice">Price on request · Ordering will be enabled once the approved selling price is available.</div>`}
         <button class="btn btn-dark" onclick="toggleWishlist(qvProduct); renderQuickView();" aria-label="Wishlist">${isWishlisted(p.id)?'♥ Saved':'♡ Wishlist'}</button>
       </div>
       <div class="qv-tabs">
@@ -3756,13 +5150,26 @@ function renderQuickView(){
 }
 
 /* ---------- cart drawer ---------- */
-function openCart(){ document.getElementById('cartOverlay').classList.add('open'); document.getElementById('cartDrawer').classList.add('open'); }
+function openCart(){
+  if(!USER) fcLoadGuestState();
+  renderCart();
+  document.getElementById('cartOverlay').classList.add('open');
+  document.getElementById('cartDrawer').classList.add('open');
+}
 function closeCartFn(){ document.getElementById('cartOverlay').classList.remove('open'); document.getElementById('cartDrawer').classList.remove('open'); }
 function renderCart(){
   const body = document.getElementById('cartBody');
   const foot = document.getElementById('cartFoot');
   if(CART.length===0){
-    body.innerHTML = `<div class="drawer-empty"><p>Your bag is empty.</p><p style="margin-top:6px;font-size:12.5px;">Explore the gallery and add something you love.</p></div>`;
+    body.innerHTML = `
+      <div class="fc-empty-state" role="status">
+        <div class="fc-empty-ornament" aria-hidden="true"><span>❋</span><i></i><span>❋</span></div>
+        <div class="fc-empty-kicker">FOREST CRAFT · THE ART OF GIVING</div>
+        <h3>Your bag awaits<br><em>a treasured piece.</em></h3>
+        <p>Discover thoughtfully crafted pieces, woven with heritage and made to be cherished.</p>
+        <button type="button" class="fc-empty-cta" onclick="closeCartFn();scrollToShop('shawls')">Explore the collection <span>↗</span></button>
+        <div class="fc-empty-foot">INDIAN HERITAGE · TIMELESS CRAFT</div>
+      </div>`;
     foot.innerHTML = '';
     return;
   }
@@ -3799,17 +5206,33 @@ function renderCart(){
 }
 
 /* ---------- wishlist drawer ---------- */
-function openWishlistDrawer(){ document.getElementById('wishOverlay').classList.add('open'); document.getElementById('wishDrawer').classList.add('open'); }
+function openWishlistDrawer(){
+  if(!USER) fcLoadGuestState();
+  renderWishlist();
+  document.getElementById('wishOverlay').classList.add('open');
+  document.getElementById('wishDrawer').classList.add('open');
+}
 function closeWishFn(){ document.getElementById('wishOverlay').classList.remove('open'); document.getElementById('wishDrawer').classList.remove('open'); }
 function renderWishlist(){
   const body = document.getElementById('wishBody');
-  if(WISHLIST.length===0){ body.innerHTML = `<div class="drawer-empty"><p>Nothing saved yet.</p></div>`; return; }
+  if(WISHLIST.length===0){
+    body.innerHTML = `
+      <div class="fc-empty-state fc-wish-empty" role="status">
+        <div class="fc-empty-ornament" aria-hidden="true"><span>❋</span><i></i><span>❋</span></div>
+        <div class="fc-empty-kicker">A COLLECTION OF YOUR OWN</div>
+        <h3>Keep what<br><em>moves your heart.</em></h3>
+        <p>Your saved favourites will find a place here. Explore the craft and keep the pieces you love close.</p>
+        <button type="button" class="fc-empty-cta" onclick="closeWishFn();scrollToShop('shawls')">Discover something special <span>↗</span></button>
+        <div class="fc-empty-foot">CURATED WITH CARE · FOREST CRAFT</div>
+      </div>`;
+    return;
+  }
   body.innerHTML = WISHLIST.map(w=>`
     <div class="wish-row">
       <img src="${w.image}" alt="${w.name}">
       <div>
         <div class="nm">${w.name}</div>
-        <div class="price">${fmt(w.price)}</div>
+        <div class="price">${priceText(w)}</div>
       </div>
       <div class="actions">
         <button onclick="moveWishToCart('${w.id}')">Move to Bag</button>
@@ -3820,35 +5243,45 @@ function renderWishlist(){
 }
   async function removeWish(id){
   if(!USER){
+    WISHLIST = WISHLIST.filter(w => w.id !== id);
+    fcPersistGuestState();
+    renderCounts(); renderWishlist(); renderProductGrid();
+    showToast('Removed from wishlist');
+    return true;
+  }
+  try{
+    const { error } = await fcSupabase
+      .from('wishlist_items')
+      .delete()
+      .eq('user_id', USER.id)
+      .eq('product_id', id);
+    if(error) throw error;
+
+    WISHLIST = WISHLIST.filter(w => w.id !== id);
+    renderCounts();
+    renderWishlist();
+    renderProductGrid();
+    showToast('Removed from wishlist');
+    return true;
+  }catch(error){
+    console.error('Wishlist remove error:', error);
+    showToast('Could not remove from wishlist');
+    return false;
+  }
+}
+async function moveWishToCart(id){
+  if(!USER){
     showToast('Please log in first');
     openAuthModal();
     return;
   }
-
-  const { error } = await fcSupabase
-    .from('wishlist_items')
-    .delete()
-    .eq('user_id', USER.id)
-    .eq('product_id', id);
-
-  if(error){
-    console.error('Wishlist remove error:', error);
-    showToast('Could not remove from wishlist');
+  const product = PRODUCTS.find(p => p.id === id);
+  if(!product){
+    showToast('Product not found');
     return;
   }
-
-  WISHLIST = WISHLIST.filter(w => w.id !== id);
-
-  renderCounts();
-  renderWishlist();
-  renderProductGrid();
-
-  showToast('Removed from wishlist');
-}
-function moveWishToCart(id){
-  const p = PRODUCTS.find(x=>x.id===id);
-  if(p) addToCart(p, p.colors[0], 1);
-  removeWish(id);
+  const added = await addToCart(product, product.colors?.[0] || '', 1);
+  if(added) await removeWish(id);
 }
 
 /* ---------- checkout modal ---------- */
@@ -5349,8 +6782,12 @@ async function loadAuthSession(){
 
 if(USER){
   renderAuth();
-  loadCloudWishlist();
-  loadCloudCart();
+  (async () => {
+    await fcSyncGuestStateToAccount();
+    await Promise.all([loadCloudWishlist(), loadCloudCart()]);
+  })();
+}else{
+  fcLoadGuestState();
 }
 
   fcSupabase.auth.onAuthStateChange(
@@ -5362,14 +6799,17 @@ if(USER){
   authStep = 'email';
   pendingAuthEmail = '';
   renderAuth();
-  loadCloudWishlist();
-  loadCloudCart();
+  (async () => {
+    await fcSyncGuestStateToAccount();
+    await Promise.all([loadCloudWishlist(), loadCloudCart()]);
+  })();
 }
 
 if(event === 'SIGNED_OUT'){
   USER = null;
   WISHLIST = [];
   CART = [];
+  fcLoadGuestState();
 
   renderAuth();
   renderCounts();
@@ -5383,26 +6823,56 @@ if(event === 'SIGNED_OUT'){
 
 /* ---------- search ---------- */
 function openSearchFn(){
-  document.getElementById('search-overlay').classList.add('open');
-  document.getElementById('searchChips').innerHTML = CATEGORIES.map(c=>`<button onclick="doSearch('${c.short}')">${c.short}</button>`).join('');
-  document.getElementById('searchInput').focus();
+  const overlay = document.getElementById('search-overlay');
+  const chips = document.getElementById('searchChips');
+  const input = document.getElementById('searchInput');
+  if(!overlay || !chips || !input) return;
+  overlay.classList.add('open');
+  chips.innerHTML = CATEGORIES.map(c =>
+    `<button type="button" onclick="doSearch('${c.short.replace(/'/g, "\\'")}')">${c.short}</button>`
+  ).join('');
+  input.focus();
 }
 function closeSearchFn(){ document.getElementById('search-overlay').classList.remove('open'); document.getElementById('searchInput').value=''; document.getElementById('searchResults').innerHTML=''; }
 function doSearch(q){
   document.getElementById('searchInput').value = q;
   renderSearchResults(q);
 }
-function renderSearchResults(q){
-  q = q.trim().toLowerCase();
+function renderSearchResults(query){
   const box = document.getElementById('searchResults');
-  if(!q){ box.innerHTML=''; return; }
-  const results = PRODUCTS.filter(p => p.name.toLowerCase().includes(q) || p.cat.includes(q) || CATEGORIES.find(c=>c.id===p.cat).short.toLowerCase().includes(q)).slice(0,8);
-  box.innerHTML = results.length ? results.map(p=>`
-    <div class="sr-item" onclick="closeSearchFn(); openQuickView('${p.id}')" data-cursor="VIEW">
-      <img src="${p.images[0]}" alt="">
-      <div><div class="nm">${p.name}</div><div class="cat">${CATEGORIES.find(c=>c.id===p.cat).short} · ${fmt(p.price)}</div></div>
-    </div>
-  `).join('') : `<p style="color:rgba(243,236,220,0.5);">No results for “${q}”.</p>`;
+  const q = String(query || '').trim().toLowerCase();
+  if(!box) return;
+  if(!q){ box.innerHTML = ''; return; }
+
+  const results = PRODUCTS.filter(p => {
+    const category = CATEGORIES.find(c => c.id === p.cat);
+    const haystack = [
+      p.name, p.cat, category?.short, category?.name,
+      p.id, p.material, p.desc
+    ].filter(Boolean).join(' ').toLowerCase();
+    return haystack.includes(q);
+  }).slice(0, 10);
+
+  if(!results.length){
+    box.textContent = '';
+    const empty = document.createElement('p');
+    empty.style.color = 'rgba(243,236,220,0.65)';
+    empty.textContent = `No results for “${String(query).trim()}”. Try a product name or category.`;
+    box.appendChild(empty);
+    return;
+  }
+
+  box.innerHTML = results.map(p => {
+    const category = CATEGORIES.find(c => c.id === p.cat);
+    const label = category?.short || p.cat || 'Forest Craft';
+    const image = p.images?.[0] || '';
+    return `
+      <button type="button" class="sr-item" style="width:100%;background:transparent;border:0;color:inherit;text-align:left;font:inherit;cursor:pointer;" onclick="closeSearchFn(); openQuickView('${p.id}')" data-cursor="VIEW">
+        <img src="${image}" alt="">
+        <span><span class="nm">${p.name}</span><span class="cat">${label} · ${priceText(p)}</span></span>
+      </button>
+    `;
+  }).join('');
 }
 
 /* ---------- footer client chips ---------- */
@@ -5552,6 +7022,26 @@ function init(){
 loadAuthSession();
 }
 document.addEventListener('DOMContentLoaded', init);
+
+/* Reliable quick-view close controls: independent of the main event wiring. */
+document.addEventListener('click', function(event){
+  const closeButton = event.target.closest && event.target.closest('.modal-close');
+  if(closeButton){
+    event.preventDefault();
+    event.stopPropagation();
+    const actions = {
+      qvClose: closeQuickView,
+      coClose: closeCheckoutFn,
+      authClose: closeAuthFn,
+      cartConfirmClose: closeCartConfirm
+    };
+    const action = actions[closeButton.id];
+    if(action) action();
+    return;
+  }
+  const overlay = document.getElementById('qvOverlay');
+  if(overlay && event.target === overlay) closeQuickView();
+}, true);
 </script>
 <style id="fc-home-v12">
 /* =========================================================
@@ -6161,32 +7651,89 @@ body.__removed-light-theme .nav-liquid-pill{
   function renderStores(){
     const wrap = document.getElementById('fcStoreGrid');
     if(!wrap) return;
+
+    // Store photography is intentionally independent of the product IMG catalogue.
+    // Paths are relative to index.html in forest-craft-integrated/.
     const locations = [
-      ['Bengaluru International Airport','Bengaluru','The original Forest Craft story began here.'],
-      ['Chennai Airport','Chennai','Airport retail presence.'],
-      ['Trivandrum Airport','Thiruvananthapuram','Airport retail presence.'],
-      ['Cochin Airport','Kochi','Airport retail presence.'],
-      ['Goa Airport','Goa','Airport retail presence.'],
-      ['Delhi Airport','Delhi','Airport retail presence.'],
-      ['Coimbatore Airport','Coimbatore','Airport retail presence.'],
-      ['Calicut Airport','Kozhikode','Airport retail presence.'],
-      ['Mangaluru Airport','Mangaluru','Airport retail presence.'],
-      ['Visakhapatnam Airport','Visakhapatnam','Airport retail presence.'],
-      ['Mumbai Airport','Mumbai','Airport retail presence.'],
-      ['Partner Retail','India','Reliance Retail, Lulu Retail and multi-brand outlets.']
+      {name:'Bengaluru Airport', city:'Bengaluru, Karnataka', detail:'The original Forest Craft airport retail presence.', photos:['page02_photo01.jpeg','page02_photo02.jpeg'], note:'Where the Forest Craft retail journey began.'},
+      {name:'Chennai Airport', city:'Chennai, Tamil Nadu', detail:'Forest Craft airport retail presence in Chennai.', photos:['page03_photo01.jpeg','page03_photo02.jpeg','page03_photo03.jpeg','page03_photo04.jpeg'], note:'A selection of the store and its handcrafted collections.'},
+      {name:'Trivandrum Airport', city:'Thiruvananthapuram, Kerala', detail:'Forest Craft airport retail presence in Kerala.', photos:['page04_photo01.jpeg','page04_photo02.jpeg'], note:'Discover Forest Craft while travelling through Kerala.'},
+      {name:'Calicut Airport', city:'Kozhikode, Kerala', detail:'Forest Craft airport retail presence in Kozhikode.', photos:['page05_photo01.jpeg','page05_photo02.jpeg','page05_photo03.jpeg'], note:'A closer look at the retail presentation.'},
+      {name:'Craft House', city:'India', detail:'A dedicated space for Indian craft and Forest Craft collections.', photos:['page06_photo01.jpeg'], note:'A celebration of Indian craftsmanship.'},
+      {name:'Reliance Fashion Factory', city:'India', detail:'Forest Craft collections at Reliance Fashion Factory.', photos:['page07_photo01.jpeg','page07_photo02.jpeg','page07_photo03.jpeg','page07_photo04.jpeg'], note:'Explore the Forest Craft collection at partner retail.'}
     ];
-    const imgs = ['hero_textile','hero_brass','hero_copper','hero_jute','hero_marquetry','hero_pillow'];
-    wrap.innerHTML = locations.map((x,i)=>{
-      const im = (typeof IMG!=='undefined' && IMG[imgs[i%imgs.length]]) || '';
-      return `<article class="fc-store-card"><div class="fc-card-image"><img src="${im}" alt="${x[0]}" loading="lazy"></div><span class="fc-store-badge">${i===0?'Origin':'Forest Craft'}</span><div class="fc-card-copy"><div class="eyebrow">${x[1]}</div><h3>${x[0]}</h3><p>${x[2]}</p></div></article>`;
+
+    wrap.innerHTML = locations.map((store,i)=>{
+      const galleryId = `fc-store-gallery-${i}`;
+      const first = `assets/stores/${store.photos[0]}`;
+      const reverse = i % 2 === 1 ? ' is-reversed' : '';
+      return `<article class="fc-store-editorial${reverse}" aria-label="${store.name}">
+        <div class="fc-store-gallery" id="${galleryId}" data-photos='${JSON.stringify(store.photos)}' data-index="0">
+          <div class="fc-store-photo-frame">
+            <img class="fc-store-photo" src="${first}" alt="${store.name} — photograph 1" loading="lazy" decoding="async">
+            <span class="fc-store-photo-mark">FOREST CRAFT · ${String(i+1).padStart(2,'0')}</span>
+            <div class="fc-store-gallery-controls">
+              <button type="button" class="fc-store-arrow" aria-label="Previous photograph" onclick="fcStoreGalleryStep('${galleryId}',-1)">‹</button>
+              <span class="fc-store-count" aria-live="polite">01 <i>/</i> ${String(store.photos.length).padStart(2,'0')}</span>
+              <button type="button" class="fc-store-arrow" aria-label="Next photograph" onclick="fcStoreGalleryStep('${galleryId}',1)">›</button>
+            </div>
+          </div>
+          <div class="fc-store-thumbnails" aria-label="Photograph selection">${store.photos.map((photo,j)=>`<button type="button" class="fc-store-thumb${j===0?' is-active':''}" aria-label="Show photograph ${j+1}" aria-pressed="${j===0?'true':'false'}" onclick="fcStoreGalleryShow('${galleryId}',${j})"><img src="assets/stores/${photo}" alt="" loading="lazy"></button>`).join('')}</div>
+        </div>
+        <div class="fc-store-editorial-copy">
+          <div class="fc-store-meta"><span>OUR RETAIL PRESENCE</span><span>${String(i+1).padStart(2,'0')} / ${String(locations.length).padStart(2,'0')}</span></div>
+          <div class="fc-store-rule"></div>
+          <div class="fc-store-city">${store.city}</div>
+          <h2>${store.name}</h2>
+          <p class="fc-store-description">${store.detail}</p>
+          <div class="fc-store-foot"><span>${store.note}</span><span class="fc-store-star" aria-hidden="true">✦</span></div>
+        </div>
+      </article>`;
     }).join('');
+
+    // Touch and trackpad swipes are scoped to the Stores galleries only.
+    wrap.querySelectorAll('.fc-store-gallery').forEach(gallery=>{
+      let startX=0, startY=0;
+      gallery.addEventListener('touchstart',event=>{
+        const t=event.changedTouches[0]; startX=t.clientX; startY=t.clientY;
+      },{passive:true});
+      gallery.addEventListener('touchend',event=>{
+        const t=event.changedTouches[0], dx=t.clientX-startX, dy=t.clientY-startY;
+        if(Math.abs(dx)>45 && Math.abs(dx)>Math.abs(dy)) window.fcStoreGalleryStep(gallery.id,dx<0?1:-1);
+      },{passive:true});
+    });
   }
+
+  window.fcStoreGalleryShow = function(galleryId,index){
+    const gallery=document.getElementById(galleryId);
+    if(!gallery) return;
+    let photos=[];
+    try{photos=JSON.parse(gallery.dataset.photos||'[]');}catch(_){return;}
+    if(!photos.length) return;
+    const next=(index+photos.length)%photos.length;
+    gallery.dataset.index=String(next);
+    const img=gallery.querySelector('.fc-store-photo');
+    if(img){img.src=`assets/stores/${photos[next]}`;img.alt=`${gallery.closest('.fc-store-editorial')?.querySelector('h2')?.textContent||'Forest Craft store'} — photograph ${next+1}`;}
+    const count=gallery.querySelector('.fc-store-count');
+    if(count) count.innerHTML=`${String(next+1).padStart(2,'0')} <i>/</i> ${String(photos.length).padStart(2,'0')}`;
+    gallery.querySelectorAll('.fc-store-thumb').forEach((button,i)=>{
+      const active=i===next; button.classList.toggle('is-active',active); button.setAttribute('aria-pressed',String(active));
+    });
+  };
+  window.fcStoreGalleryStep = function(galleryId,direction){
+    const gallery=document.getElementById(galleryId);
+    if(!gallery) return;
+    const photos=JSON.parse(gallery.dataset.photos||'[]');
+    const current=Number(gallery.dataset.index||0);
+    window.fcStoreGalleryShow(galleryId,(current+direction+photos.length)%photos.length);
+  };
 
   function renderHomeNew(){
     const wrap=document.getElementById('fcHomeNewGrid');
     if(!wrap || typeof PRODUCTS==='undefined') return;
-    const items=PRODUCTS.slice(0,4);
-    wrap.innerHTML=items.map(p=>`<article class="fc-home-product" onclick="openQuickView('${p.id}')"><img src="${p.images[0]}" alt="${p.name}" loading="lazy"><div class="fc-home-product-copy"><small>${(typeof CATEGORIES!=='undefined' ? (CATEGORIES.find(c=>c.id===p.cat)?.short || p.cat) : p.cat)}</small><strong>${p.name}</strong><span>${fmt(p.price)}</span></div></article>`).join('');
+    const featuredIds=['FC-SHAWL-01','FC-SHAWL-02','FC-SHAWL-03','FC-SHAWL-04'];
+    const items=featuredIds.map(id=>PRODUCTS.find(p=>p.id===id)).filter(Boolean);
+    wrap.innerHTML=items.map(p=>`<article class="fc-home-product" onclick="openQuickView('${p.id}')"><img src="${p.images[0]}" alt="${p.name}" loading="lazy"><div class="fc-home-product-copy"><small>${(typeof CATEGORIES!=='undefined' ? (CATEGORIES.find(c=>c.id===p.cat)?.short || p.cat) : p.cat)}</small><strong>${p.name}</strong><span>${priceText(p)}</span></div></article>`).join('');
   }
 
   function initRoutes(){
@@ -6563,8 +8110,241 @@ body.__removed-light-theme .nav-liquid-pill{
 @media(prefers-reduced-motion:reduce){
   #topnav,#topnav .nav-center > .nav-liquid-pill{transition:none !important;}
 }
+#qvBox{position:relative;}
+#qvClose{position:absolute;top:14px;right:16px;z-index:100;pointer-events:auto;cursor:pointer;display:flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.76);color:#1c1815;border:1px solid rgba(28,24,21,.16);font-size:28px;line-height:1;}
+#qvClose:hover{background:#fff;transform:scale(1.04);}
+.fc-price-pending{display:inline-flex;align-items:center;justify-content:center;padding:9px 12px;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--gold-soft);background:rgba(201,164,92,.09);border:1px solid rgba(201,164,92,.22);border-radius:3px;}
+.fc-price-notice{width:100%;padding:14px 16px;border:1px solid rgba(201,164,92,.28);background:rgba(201,164,92,.08);color:var(--ink);font-size:13px;line-height:1.6;}
 </style>
 <!-- END REFINED OUTER NAV + ONE LIQUID GLASS PILL -->
+
+
+
+<!-- Forest Craft: isolated Stores-only editorial treatment -->
+<style id="fc-stores-only-editorial">
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500;6..96,600&family=Manrope:wght@400;500;600&display=swap');
+#fc-page-stores{background:radial-gradient(90% 55% at 50% 0%,rgba(111,35,54,.24),transparent 72%),linear-gradient(180deg,#260f18 0%,#1b0b11 100%);color:#f4eadc;padding-bottom:100px;}
+#fc-page-stores .fc-route-inner{width:min(1120px,calc(100% - 48px));}
+#fc-page-stores .fc-route-heading{max-width:900px;margin:0 auto 54px;text-align:center;}
+#fc-page-stores .fc-route-heading .eyebrow{color:#d9b879;font-family:'Manrope',sans-serif;font-size:9px;letter-spacing:.3em;}
+#fc-page-stores .fc-route-heading h1{font-family:'Bodoni Moda',serif;font-weight:400;letter-spacing:-.035em;font-size:clamp(43px,6.4vw,76px);line-height:.99;color:#f5eadc;margin:14px 0 16px;}
+#fc-page-stores .fc-route-heading p{font-family:'Manrope',sans-serif;font-size:12px;line-height:1.9;color:rgba(244,234,220,.67);margin:0 auto;}
+#fc-page-stores .fc-store-grid{display:flex;flex-direction:column;gap:18px;margin:0 0 46px;}
+#fc-page-stores .fc-store-editorial{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:18px;align-items:stretch;padding:10px;border:1px solid rgba(225,190,128,.22);border-radius:25px;background:linear-gradient(135deg,rgba(255,255,255,.075),rgba(255,255,255,.018));box-shadow:inset 0 1px 0 rgba(255,255,255,.09),0 18px 48px rgba(0,0,0,.22);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);overflow:hidden;}
+#fc-page-stores .fc-store-editorial.is-reversed .fc-store-gallery{order:2;}
+#fc-page-stores .fc-store-editorial.is-reversed .fc-store-editorial-copy{order:1;}
+#fc-page-stores .fc-store-gallery{min-width:0;display:flex;flex-direction:column;gap:9px;}
+#fc-page-stores .fc-store-photo-frame{position:relative;aspect-ratio:1.42/1;min-height:260px;overflow:hidden;border-radius:17px;background:#16090e;border:1px solid rgba(231,201,126,.15);}
+#fc-page-stores .fc-store-photo{display:block;width:100%;height:100%;object-fit:cover;object-position:center;transition:opacity .25s ease,transform .8s cubic-bezier(.22,.68,.19,1);}
+#fc-page-stores .fc-store-photo-frame:hover .fc-store-photo{transform:scale(1.025);}
+#fc-page-stores .fc-store-photo-mark{position:absolute;left:17px;bottom:15px;color:#f7ead4;font:600 8px 'Manrope',sans-serif;letter-spacing:.2em;text-shadow:0 1px 8px #000;}
+#fc-page-stores .fc-store-gallery-controls{position:absolute;inset:50% 13px auto;transform:translateY(-50%);display:flex;align-items:center;justify-content:space-between;pointer-events:none;}
+#fc-page-stores .fc-store-arrow{pointer-events:auto;width:35px;height:35px;border-radius:50%;border:1px solid rgba(246,224,184,.55);background:rgba(30,12,19,.58);color:#f8e9cf;font:24px/1 'Manrope',sans-serif;display:grid;place-items:center;backdrop-filter:blur(12px);transition:background .25s,border-color .25s,transform .25s;}
+#fc-page-stores .fc-store-arrow:hover{background:rgba(194,151,83,.3);border-color:#e4c17d;transform:scale(1.06);}
+#fc-page-stores .fc-store-count{position:absolute;right:48px;bottom:-105px;color:#f5e6cc;font:500 9px 'Manrope',sans-serif;letter-spacing:.12em;}
+#fc-page-stores .fc-store-count i{font-style:normal;color:#c9a66a;padding:0 4px;}
+#fc-page-stores .fc-store-thumbnails{display:flex;gap:7px;overflow-x:auto;padding:1px 1px 3px;scrollbar-width:thin;scrollbar-color:rgba(215,181,119,.5) transparent;}
+#fc-page-stores .fc-store-thumb{flex:0 0 54px;width:54px;height:43px;padding:2px;border:1px solid rgba(231,201,126,.2);border-radius:8px;background:rgba(255,255,255,.04);opacity:.62;overflow:hidden;transition:opacity .2s,border-color .2s;}
+#fc-page-stores .fc-store-thumb.is-active,#fc-page-stores .fc-store-thumb:hover{opacity:1;border-color:#d6b16f;}
+#fc-page-stores .fc-store-thumb img{width:100%;height:100%;object-fit:cover;border-radius:5px;}
+#fc-page-stores .fc-store-editorial-copy{min-width:0;display:flex;flex-direction:column;justify-content:center;padding:clamp(20px,3vw,42px);border:1px solid rgba(231,201,126,.18);border-radius:17px;background:linear-gradient(145deg,rgba(255,255,255,.075),rgba(255,255,255,.025)),radial-gradient(100% 100% at 100% 0%,rgba(135,57,72,.24),transparent 70%);}
+#fc-page-stores .fc-store-meta{display:flex;justify-content:space-between;gap:12px;color:#d8b879;font:600 8px 'Manrope',sans-serif;letter-spacing:.18em;}
+#fc-page-stores .fc-store-rule{height:1px;background:linear-gradient(90deg,rgba(222,190,133,.75),rgba(222,190,133,.08));margin:17px 0 23px;}
+#fc-page-stores .fc-store-city{font:500 8px 'Manrope',sans-serif;letter-spacing:.19em;text-transform:uppercase;color:#c9a66a;margin-bottom:9px;}
+#fc-page-stores .fc-store-editorial-copy h2{font:400 clamp(30px,3.5vw,45px)/1.02 'Bodoni Moda',serif;letter-spacing:-.025em;color:#f5eadc;margin:0 0 13px;}
+#fc-page-stores .fc-store-description{font:400 11px/1.9 'Manrope',sans-serif;color:rgba(244,234,220,.72);margin:0;max-width:390px;}
+#fc-page-stores .fc-store-foot{display:flex;align-items:center;justify-content:space-between;gap:14px;border-top:1px solid rgba(231,201,126,.19);padding-top:16px;margin-top:25px;color:rgba(224,199,155,.67);font:500 8px/1.6 'Manrope',sans-serif;letter-spacing:.09em;text-transform:uppercase;}
+#fc-page-stores .fc-store-star{color:#d9b879;font-size:15px;}
+#fc-page-stores .fc-quote-card{border-color:rgba(231,201,126,.2);color:#f2e5d4;font-family:'Bodoni Moda',serif;font-weight:400;}
+#fc-page-stores .fc-quote-card span{font-family:'Manrope',sans-serif;color:#d9b879;}
+#fc-page-stores .fc-store-note{font-family:'Manrope',sans-serif;color:rgba(244,234,220,.48);}
+@media(max-width:760px){
+ #fc-page-stores .fc-route-inner{width:min(100% - 28px,600px);}
+ #fc-page-stores .fc-route-heading{margin-bottom:32px;}
+ #fc-page-stores .fc-store-grid{gap:14px;}
+ #fc-page-stores .fc-store-editorial{grid-template-columns:1fr;gap:10px;padding:8px;border-radius:20px;}
+ #fc-page-stores .fc-store-editorial.is-reversed .fc-store-gallery,#fc-page-stores .fc-store-editorial.is-reversed .fc-store-editorial-copy{order:initial;}
+ #fc-page-stores .fc-store-photo-frame{aspect-ratio:1.22/1;min-height:210px;}
+ #fc-page-stores .fc-store-editorial-copy{padding:22px 20px;border-radius:14px;}
+ #fc-page-stores .fc-store-editorial-copy h2{font-size:36px;}
+ #fc-page-stores .fc-store-count{right:47px;}
+}
+@media(prefers-reduced-motion:reduce){#fc-page-stores .fc-store-photo,#fc-page-stores .fc-store-arrow{transition:none;}}
+</style>
+<!-- End Stores-only editorial treatment -->
+
+
+
+<!-- FOREST CRAFT — WARM IVORY CARD HEADINGS ONLY -->
+<style id="fc-warm-ivory-card-headings">
+  /* Shop category titles and Collections card titles only */
+  #fc-route-layer .fc-category-card .fc-card-copy h3,
+  #fc-route-layer .fc-collection-card .fc-card-copy h3 {
+    color: #F2E8D8 !important;
+  }
+</style>
+<!-- End warm ivory card heading fix -->
+
+
+<style id="fc-search-empty-luxury-fix">
+/* Forest Craft — refined empty states, limited to cart and wishlist drawers. */
+#cartBody .fc-empty-state, #wishBody .fc-empty-state{
+  position:relative; isolation:isolate; overflow:hidden; min-height:440px;
+  margin:12px; padding:52px 25px 36px; display:flex; flex-direction:column;
+  align-items:center; justify-content:center; text-align:center;
+  color:#f4ead8; border:1px solid rgba(190,151,91,.38); border-radius:5px;
+  background:
+    radial-gradient(ellipse at 50% 38%, rgba(121,49,48,.36), transparent 58%),
+    linear-gradient(145deg,#210d10 0%,#351318 48%,#19090c 100%);
+  box-shadow:inset 0 0 0 5px rgba(190,151,91,.055), inset 0 0 55px rgba(0,0,0,.34);
+}
+#cartBody .fc-empty-state:before, #wishBody .fc-empty-state:before{
+  content:""; position:absolute; inset:13px; border:1px solid rgba(190,151,91,.18); pointer-events:none;
+}
+#cartBody .fc-empty-state:after, #wishBody .fc-empty-state:after{
+  content:"❧"; position:absolute; right:18px; bottom:10px; font:48px Georgia,serif;
+  color:rgba(205,169,111,.13); transform:rotate(-22deg); pointer-events:none;
+}
+.fc-empty-ornament{display:flex; align-items:center; justify-content:center; gap:13px; color:#c7a36b; margin-bottom:27px;}
+.fc-empty-ornament span{font-size:21px; line-height:1;}
+.fc-empty-ornament i{display:block; width:76px; height:1px; background:linear-gradient(90deg,transparent,#c7a36b,transparent);}
+.fc-empty-kicker{font:10px/1.5 'Work Sans',sans-serif; letter-spacing:.24em; color:#c7a36b; margin-bottom:17px;}
+#cartBody .fc-empty-state h3, #wishBody .fc-empty-state h3{
+  margin:0; color:#f7efdf; font:400 clamp(27px,4vw,36px)/1.16 'Fraunces',Georgia,serif; letter-spacing:-.025em;
+}
+#cartBody .fc-empty-state h3 em, #wishBody .fc-empty-state h3 em{color:#d5b782; font-weight:400;}
+#cartBody .fc-empty-state p, #wishBody .fc-empty-state p{
+  max-width:270px; margin:17px auto 25px; color:rgba(247,239,223,.72);
+  font:12px/1.9 'Work Sans',sans-serif;
+}
+.fc-empty-cta{position:relative; z-index:1; display:inline-flex; align-items:center; gap:17px;
+  padding:12px 17px; border:1px solid rgba(207,174,119,.65); border-radius:2px;
+  background:rgba(10,5,6,.18); color:#f5ead7; font:10px 'Work Sans',sans-serif;
+  letter-spacing:.12em; text-transform:uppercase; cursor:pointer; transition:background .25s,border-color .25s;}
+.fc-empty-cta:hover{background:rgba(190,151,91,.16);border-color:#d5b782;}
+.fc-empty-cta span{font-size:16px;color:#d5b782;}
+.fc-empty-foot{margin-top:34px; color:rgba(205,169,111,.58); font:8px 'Work Sans',sans-serif; letter-spacing:.2em;}
+@media(max-width:480px){#cartBody .fc-empty-state,#wishBody .fc-empty-state{min-height:390px;margin:8px;padding:40px 18px 28px;}}
+</style>
+<script id="fc-search-reliable-wiring">
+/* Capture-phase fallback: keeps search usable even if another optional UI
+   initializer exits before the standard wireEvents() reaches search setup. */
+(function(){
+  document.addEventListener('click', function(event){
+    const trigger = event.target.closest && event.target.closest('#openSearch');
+    const close = event.target.closest && event.target.closest('#closeSearch');
+    if(trigger){
+      event.preventDefault(); event.stopImmediatePropagation();
+      if(typeof openSearchFn === 'function') openSearchFn();
+    } else if(close){
+      event.preventDefault(); event.stopImmediatePropagation();
+      if(typeof closeSearchFn === 'function') closeSearchFn();
+    }
+  }, true);
+  document.addEventListener('input', function(event){
+    if(event.target && event.target.id === 'searchInput' && typeof renderSearchResults === 'function'){
+      renderSearchResults(event.target.value);
+    }
+  }, true);
+  document.addEventListener('keydown', function(event){
+    if(event.key === 'Enter' && event.target && event.target.id === 'searchInput'){
+      const first = document.querySelector('#searchResults .sr-item');
+      if(first){ event.preventDefault(); first.click(); }
+    }
+  });
+})();
+</script>
+
+
+
+<!-- Forest Craft drawer visibility + left-side interaction correction -->
+<style id="fc-cart-wishlist-drawer-visibility-fix">
+  /* Keep shopping panels above page content and make them slide in from the left. */
+  #cartOverlay, #wishOverlay {
+    position: fixed !important; inset: 0 !important; z-index: 11990 !important;
+    background: rgba(12, 7, 8, .62) !important;
+    opacity: 0 !important; visibility: hidden !important; pointer-events: none !important;
+    transition: opacity .28s ease, visibility .28s ease !important;
+  }
+  #cartOverlay.open, #wishOverlay.open {
+    opacity: 1 !important; visibility: visible !important; pointer-events: auto !important;
+  }
+  #cartDrawer, #wishDrawer {
+    position: fixed !important; top: 0 !important; bottom: 0 !important; left: 0 !important; right: auto !important;
+    width: min(460px, 92vw) !important; height: 100dvh !important; max-height: 100dvh !important;
+    display: flex !important; flex-direction: column !important;
+    z-index: 11991 !important; visibility: visible !important; pointer-events: auto !important;
+    background: #f5efe4 !important; color: #261719 !important;
+    transform: translate3d(-105%, 0, 0) !important;
+    transition: transform .38s cubic-bezier(.22,.68,.19,1) !important;
+    box-shadow: 18px 0 55px rgba(0,0,0,.28) !important;
+    overflow: hidden !important;
+  }
+  #cartDrawer.open, #wishDrawer.open { transform: translate3d(0,0,0) !important; }
+  #cartDrawer .drawer-head, #wishDrawer .drawer-head {
+    flex: 0 0 auto; background: linear-gradient(120deg,#2a1015,#451b22) !important;
+    color: #f5ead8 !important; border-bottom: 1px solid rgba(198,160,99,.45) !important;
+  }
+  #cartDrawer .drawer-head h3, #wishDrawer .drawer-head h3,
+  #cartDrawer .drawer-head button, #wishDrawer .drawer-head button { color: #f5ead8 !important; }
+  #cartDrawer .drawer-body, #wishDrawer .drawer-body {
+    flex: 1 1 auto !important; min-height: 0 !important; overflow-y: auto !important;
+    overscroll-behavior: contain; background: #f5efe4 !important;
+  }
+  #cartDrawer .drawer-foot { flex: 0 0 auto !important; background: #f5efe4 !important; }
+  #cartDrawer .cart-row, #wishDrawer .wish-row { color: #261719; }
+  @media (max-width: 520px) {
+    #cartDrawer, #wishDrawer { width: 100vw !important; }
+  }
+</style>
+<script id="fc-cart-wishlist-drawer-click-fix">
+(function () {
+  function openPanel(panelId, overlayId, renderFn) {
+    try { if (typeof renderFn === 'function') renderFn(); } catch (error) { console.error('Drawer render error:', error); }
+    var panel = document.getElementById(panelId);
+    var overlay = document.getElementById(overlayId);
+    if (!panel || !overlay) return;
+    overlay.classList.add('open');
+    panel.classList.add('open');
+    panel.setAttribute('aria-hidden', 'false');
+    overlay.setAttribute('aria-hidden', 'false');
+  }
+  function closePanel(panelId, overlayId) {
+    var panel = document.getElementById(panelId);
+    var overlay = document.getElementById(overlayId);
+    if (panel) { panel.classList.remove('open'); panel.setAttribute('aria-hidden', 'true'); }
+    if (overlay) { overlay.classList.remove('open'); overlay.setAttribute('aria-hidden', 'true'); }
+  }
+  document.addEventListener('click', function (event) {
+    var cartButton = event.target.closest && event.target.closest('#openCart');
+    var wishButton = event.target.closest && event.target.closest('#openWishlist');
+    var closeCart = event.target.closest && event.target.closest('#closeCart');
+    var closeWish = event.target.closest && event.target.closest('#closeWish');
+    var cartBackdrop = event.target.closest && event.target.closest('#cartOverlay');
+    var wishBackdrop = event.target.closest && event.target.closest('#wishOverlay');
+    if (cartButton) {
+      event.preventDefault(); event.stopImmediatePropagation();
+      if (typeof fcLoadGuestState === 'function' && !USER) fcLoadGuestState();
+      openPanel('cartDrawer', 'cartOverlay', renderCart);
+    } else if (wishButton) {
+      event.preventDefault(); event.stopImmediatePropagation();
+      if (typeof fcLoadGuestState === 'function' && !USER) fcLoadGuestState();
+      openPanel('wishDrawer', 'wishOverlay', renderWishlist);
+    } else if (closeCart || cartBackdrop) {
+      event.preventDefault(); event.stopImmediatePropagation(); closePanel('cartDrawer', 'cartOverlay');
+    } else if (closeWish || wishBackdrop) {
+      event.preventDefault(); event.stopImmediatePropagation(); closePanel('wishDrawer', 'wishOverlay');
+    }
+  }, true);
+  document.addEventListener('keydown', function (event) {
+    if (event.key === 'Escape') {
+      closePanel('cartDrawer', 'cartOverlay');
+      closePanel('wishDrawer', 'wishOverlay');
+    }
+  });
+})();
+</script>
+<!-- End Forest Craft drawer correction -->
 
 </body>
 </html>

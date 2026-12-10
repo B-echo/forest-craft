@@ -1,0 +1,721 @@
+[
+  {
+    "id": "FC-SHAWL-01",
+    "cat": "shawls",
+    "name": "Royal Blue Jamavar-Pattern Viscose Stole",
+    "price": 1485,
+    "images": [
+      "assets/products/shawls/product-01-01.png",
+      "assets/products/shawls/product-01-02.png",
+      "assets/products/shawls/product-01-03.png",
+      "assets/products/shawls/product-01-04.png"
+    ],
+    "colors": [
+      "#b8a78b"
+    ],
+    "material": "Viscose",
+    "desc": "Bring timeless elegance to your look with this royal blue viscose stole, detailed with intricate beige-gold floral and paisley-inspired motifs. An ornate patterned border and matching tassels complete the design, making it a versatile accessory for festive occasions, celebrations, and everyday styling.",
+    "story": {
+      "material": "Viscose",
+      "craft": "The inventory row lists “Embroidery,” while the supplied specification graphic says “Woven Jamavar.” Confirm the actual technique before publishing.",
+      "tradition": "Jamavar-inspired motifs; avoid claiming a specific region or handmade technique unless verified.",
+      "detail": "Royal blue base, beige-gold floral and paisley motifs, decorative border, and tassels.",
+      "finished": "Tassels are visible in the supplied photos.",
+      "size": "30 × 82 inches",
+      "colour": "Royal blue with beige-gold motifs",
+      "design": "Floral and paisley-style pattern with ornate border",
+      "finish": "Decorative border with tassels"
+    },
+    "sku": "SH1040A",
+    "barcode": "8904544700636",
+    "size": "30 × 82 inches",
+    "colour": "Royal blue with beige-gold motifs",
+    "design": "Floral and paisley-style pattern with ornate border",
+    "finish": "Decorative border with tassels",
+    "hsn": "62141020",
+    "gst": "5% — confirm correct tax column against Excel headings"
+  },
+  {
+    "id": "FC-SHAWL-02",
+    "cat": "shawls",
+    "name": "Dark Navy Elephant Motif Viscose Stole",
+    "price": 1485,
+    "images": [
+      "assets/products/shawls/product-02-01.png",
+      "assets/products/shawls/product-02-02.png",
+      "assets/products/shawls/product-02-03.png",
+      "assets/products/shawls/product-02-04.png"
+    ],
+    "colors": [
+      "#202536"
+    ],
+    "material": "Viscose",
+    "desc": "Make a statement with this dark navy viscose stole, adorned with intricate elephant motifs, delicate floral patterns and an ornate contrasting border. Rust, coral and beige-gold tones stand out against the deep base, while the decorative tassel finish completes the look. A distinctive accessory for festive styling, cultural celebrations and elevated everyday wear.",
+    "story": {
+      "material": "Viscose — copied from supplied row",
+      "craft": "The inventory row says “Embroidery.” Confirm whether the actual product is embroidered, woven, printed, or a combination before publishing.",
+      "tradition": "Elephant and floral motifs with an ornate decorative border; avoid claiming a specific regional origin unless verified.",
+      "detail": "Dark navy ground, elephant figures, floral detailing, central tree-like motif, and contrasting border.",
+      "finished": "Dark and beige-toned tassels are visible in the supplied photos.",
+      "size": "30 × 82 inches — copied from supplied row",
+      "colour": "Dark navy / black base with rust, coral, beige and gold-toned motifs",
+      "design": "Elephant motifs, floral patterning, decorative border and tree-like central motif",
+      "finish": "Contrasting tassels in dark and beige tones"
+    },
+    "sku": "SH1040A — copied from supplied row; verify because it duplicates the previous design",
+    "barcode": "8904544700636 — copied from supplied row; verify for this design",
+    "size": "30 × 82 inches — copied from supplied row",
+    "colour": "Dark navy / black base with rust, coral, beige and gold-toned motifs",
+    "design": "Elephant motifs, floral patterning, decorative border and tree-like central motif",
+    "finish": "Contrasting tassels in dark and beige tones",
+    "hsn": "62141020 — copied from supplied row; verify",
+    "gst": "5% — provisional; confirm against Excel headings"
+  },
+  {
+    "id": "FC-SHAWL-03",
+    "cat": "shawls",
+    "name": "Crimson Floral Viscose Stole with Ornate Border",
+    "price": 1485,
+    "images": [
+      "assets/products/shawls/product-03-01.png",
+      "assets/products/shawls/product-03-02.png",
+      "assets/products/shawls/product-03-03.png",
+      "assets/products/shawls/product-03-04.png"
+    ],
+    "colors": [
+      "#8d2638"
+    ],
+    "material": "Viscose",
+    "desc": "Rich crimson tones and intricate golden floral detailing give this viscose stole a warm, festive character. An ornate paisley-inspired border frames the design, while coordinating tassels add a graceful finishing touch. Style it with occasion wear or use it to bring colour and pattern to an everyday ensemble.",
+    "story": {
+      "material": "Viscose — copied from supplied row",
+      "craft": "The inventory row lists “Embroidery,” and the supplied graphic says “Embroidered Design.” Confirm the actual technique before publishing.",
+      "tradition": "Floral and paisley-inspired decorative styling; specific regional origin is not verified.",
+      "detail": "Crimson ground, dense floral motifs, ornate gold-toned border and tassel finish.",
+      "finished": "Contrasting tassels are visible in the supplied photos.",
+      "size": "30 × 82 inches — copied from supplied row",
+      "colour": "Crimson / deep red with antique-gold, beige and olive-toned detailing",
+      "design": "All-over floral motifs with an ornate paisley-inspired border",
+      "finish": "Decorative border with contrasting tassels"
+    },
+    "sku": "SH1040A — copied from supplied row; verify for this design",
+    "barcode": "8904544700636 — copied from supplied row; verify for this design",
+    "size": "30 × 82 inches — copied from supplied row",
+    "colour": "Crimson / deep red with antique-gold, beige and olive-toned detailing",
+    "design": "All-over floral motifs with an ornate paisley-inspired border",
+    "finish": "Decorative border with contrasting tassels",
+    "hsn": "62141020 — copied from supplied row; verify",
+    "gst": "5% — provisional; confirm against Excel headings"
+  },
+  {
+    "id": "FC-SHAWL-04",
+    "cat": "shawls",
+    "name": "Crimson Viscose Stole with Elephant Motif Border",
+    "price": 1555,
+    "images": [
+      "assets/products/shawls/product-04-01.png",
+      "assets/products/shawls/product-04-02.png",
+      "assets/products/shawls/product-04-03.png",
+      "assets/products/shawls/product-04-04.png"
+    ],
+    "colors": [
+      "#8d2638"
+    ],
+    "material": "Viscose",
+    "desc": "Make an elegant statement with this crimson viscose stole, designed with a rich red centre and a striking ivory-beige border featuring traditional elephant and floral motifs. Finished with coordinated tassels, it brings a refined touch to festive ensembles, celebrations and special occasions.",
+    "story": {
+      "material": "Viscose",
+      "craft": "Listed as embroidery in the supplied inventory. The photo shows decorative elephant motifs along the border; confirm the technique before making a more specific claim.",
+      "tradition": "Elephant and floral motifs; specific regional origin is not verified.",
+      "detail": "Crimson centre, ivory-beige side borders, dark red elephant motifs, fine ornamental edging.",
+      "finished": "Tassels in beige and red tones.",
+      "size": "30 × 82 inches",
+      "colour": "Crimson / deep red with ivory-beige border and dark red elephant motifs",
+      "design": "Plain-textured red centre with a decorative elephant and floral border",
+      "finish": "Contrasting border with beige and red-toned tassels"
+    },
+    "sku": "SH1041A",
+    "barcode": "8904544700643",
+    "size": "30 × 82 inches",
+    "colour": "Crimson / deep red with ivory-beige border and dark red elephant motifs",
+    "design": "Plain-textured red centre with a decorative elephant and floral border",
+    "finish": "Contrasting border with beige and red-toned tassels",
+    "hsn": "62141020",
+    "gst": "5% — confirm against the Excel column heading"
+  },
+  {
+    "id": "FC-SHAWL-05",
+    "cat": "shawls",
+    "name": "Purple Paisley Viscose Stole with Ornate Border",
+    "price": 1555,
+    "images": [
+      "assets/products/shawls/product-05-01.png",
+      "assets/products/shawls/product-05-02.png",
+      "assets/products/shawls/product-05-03.png",
+      "assets/products/shawls/product-05-04.png"
+    ],
+    "colors": [
+      "#594064"
+    ],
+    "material": "Viscose",
+    "desc": "Discover rich, intricate detailing in this deep plum viscose stole, featuring sweeping paisley motifs and ornamental floral patterns in dusty pink, muted blue and beige tones. A finely patterned border frames the design, while olive-toned tassels provide a distinctive finish. Style it with occasion wear or use it to add colour and artistry to a refined everyday look.",
+    "story": {
+      "material": "Viscose",
+      "craft": "Listed as embroidery in the supplied inventory and graphic; verify whether it is embroidered, woven, printed, or a combination.",
+      "tradition": "Paisley and floral ornamental design; specific regional origin is not confirmed.",
+      "detail": "Deep plum base, large paisley motifs, layered floral detailing and ornate borders.",
+      "finished": "Olive-toned tassels are visible in the photos.",
+      "size": "30 × 82 inches",
+      "colour": "Deep plum / purple with dusty pink, muted blue, beige and olive details",
+      "design": "Large paisley motifs with intricate floral and ornamental borders",
+      "finish": "Olive-toned tassels"
+    },
+    "sku": "SH1041A — copied from supplied row; verify for this different design",
+    "barcode": "8904544700643 — copied from supplied row; verify for this different design",
+    "size": "30 × 82 inches",
+    "colour": "Deep plum / purple with dusty pink, muted blue, beige and olive details",
+    "design": "Large paisley motifs with intricate floral and ornamental borders",
+    "finish": "Olive-toned tassels",
+    "hsn": "62141020",
+    "gst": "5% — confirm against Excel column headings"
+  },
+  {
+    "id": "FC-SHAWL-06",
+    "cat": "shawls",
+    "name": "Crimson Viscose Stole with Ornate Gold Border",
+    "price": 1555,
+    "images": [
+      "assets/products/shawls/product-06-01.png",
+      "assets/products/shawls/product-06-02.png",
+      "assets/products/shawls/product-06-03.png",
+      "assets/products/shawls/product-06-04.png"
+    ],
+    "colors": [
+      "#8d2638"
+    ],
+    "material": "Viscose",
+    "desc": "Elegant and striking, this deep crimson viscose stole pairs a rich, understated centre with an intricate antique-gold border featuring floral and paisley-inspired detailing. Finished with coordinating olive-toned tassels, it adds a refined traditional accent to festive outfits, celebrations and evening ensembles.",
+    "story": {
+      "material": "Viscose",
+      "craft": "Listed as embroidery in the supplied inventory and graphic; confirm whether the actual technique is embroidery, weaving, printing, or a combination.",
+      "tradition": "Floral and paisley-inspired ornamentation; specific regional origin is not verified.",
+      "detail": "Crimson body, gold-toned patterned side borders and ornate end panel.",
+      "finished": "Olive-toned tassels visible in the supplied photos.",
+      "size": "30 × 82 inches",
+      "colour": "Deep crimson red with antique-gold / mustard-gold detailing and olive-toned tassels",
+      "design": "Plain red centre with ornate floral and paisley-inspired border panels",
+      "finish": "Decorative end border and olive-toned tassels"
+    },
+    "sku": "SH1041A — copied from supplied row; verify for this design",
+    "barcode": "8904544700643 — copied from supplied row; verify for this design",
+    "size": "30 × 82 inches",
+    "colour": "Deep crimson red with antique-gold / mustard-gold detailing and olive-toned tassels",
+    "design": "Plain red centre with ornate floral and paisley-inspired border panels",
+    "finish": "Decorative end border and olive-toned tassels",
+    "hsn": "62141020",
+    "gst": "5% — confirm against Excel column headings"
+  },
+  {
+    "id": "FC-SHAWL-07",
+    "cat": "shawls",
+    "name": "Multicolour Floral Viscose Stole with Pink Ornamental Border",
+    "price": 1655,
+    "images": [
+      "assets/products/shawls/product-07-01.png",
+      "assets/products/shawls/product-07-02.png",
+      "assets/products/shawls/product-07-03.png",
+      "assets/products/shawls/product-07-04.png"
+    ],
+    "colors": [
+      "#77808f"
+    ],
+    "material": "Viscose",
+    "desc": "Bring colour and artistry to your wardrobe with this slate blue-grey viscose stole, adorned with vibrant floral motifs in pink, magenta, orange, mustard and olive tones. A richly patterned pink ornamental border frames the design, creating a striking contrast and an elegant finish. Style it with festive outfits or add a colourful accent to everyday looks.",
+    "story": {
+      "material": "Viscose",
+      "craft": "Listed as embroidery in the supplied inventory and graphic; confirm whether the actual technique is embroidery, weaving, printing, or a combination.",
+      "tradition": "Floral and ornamental patterning; specific regional origin is not verified.",
+      "detail": "Blue-grey ground, multicolour floral motifs and a detailed pink-magenta border.",
+      "finished": "Clean-edged border visible in the photos; verify finishing details from the physical product.",
+      "size": "30 × 82 inches",
+      "colour": "Slate blue-grey base with pink, magenta, orange, mustard and olive floral motifs",
+      "design": "All-over floral motifs with an ornate magenta-pink decorative border",
+      "finish": "Decorative border; no tassels are clearly visible in the supplied images"
+    },
+    "sku": "SH1042A",
+    "barcode": "8904544700650",
+    "size": "30 × 82 inches",
+    "colour": "Slate blue-grey base with pink, magenta, orange, mustard and olive floral motifs",
+    "design": "All-over floral motifs with an ornate magenta-pink decorative border",
+    "finish": "Decorative border; no tassels are clearly visible in the supplied images",
+    "hsn": "62141020",
+    "gst": "5% — confirm against Excel column headings"
+  },
+  {
+    "id": "FC-SHAWL-08",
+    "cat": "shawls",
+    "name": "Ivory Fine Wool Stole with Multicolour Elephant Motifs",
+    "price": 3935,
+    "images": [
+      "assets/products/shawls/product-08-01.png",
+      "assets/products/shawls/product-08-02.png",
+      "assets/products/shawls/product-08-03.png",
+      "assets/products/shawls/product-08-04.png"
+    ],
+    "colors": [
+      "#e7dfcc"
+    ],
+    "material": "Fine wool, as listed in supplied inventory row",
+    "desc": "Soft ivory tones and colourful elephant motifs give this fine wool stole a graceful, understated character. Rows of decorative elephants in muted pink, rust, beige and sage-green sit against a subtly textured natural ground, creating a distinctive design that feels elegant without being overpowering. Style it over occasion wear or layer it for a refined everyday look.",
+    "story": {
+      "material": "Fine wool, as listed in supplied inventory row",
+      "craft": "Listed as embroidery; confirm whether the motifs are embroidered, woven, printed, or a combination before making a definitive claim.",
+      "tradition": "Elephant motif design; specific regional origin is not confirmed.",
+      "detail": "Ivory textured base, multicolour elephant motifs arranged in horizontal rows, muted earthy palette.",
+      "finished": "Verify the physical product's edge and fringe finishing before publishing.",
+      "size": "30 × 82 inches",
+      "colour": "Ivory / natural cream with muted pink, rust, beige and sage-green elephant motifs",
+      "design": "Textured ivory body with rows of colourful elephant motifs near the lower border",
+      "finish": "Light, natural-looking edges; confirm exact finishing details from the physical product"
+    },
+    "sku": "SH1043A",
+    "barcode": "8904544700667",
+    "size": "30 × 82 inches",
+    "colour": "Ivory / natural cream with muted pink, rust, beige and sage-green elephant motifs",
+    "design": "Textured ivory body with rows of colourful elephant motifs near the lower border",
+    "finish": "Light, natural-looking edges; confirm exact finishing details from the physical product",
+    "hsn": "62141020",
+    "gst": "5% — confirm against Excel column headings"
+  },
+  {
+    "id": "FC-SHAWL-09",
+    "cat": "shawls",
+    "name": "Ivory Fine Wool Stole with Pastel Elephant Motifs",
+    "price": 3935,
+    "images": [
+      "assets/products/shawls/product-09-01.png",
+      "assets/products/shawls/product-09-02.png",
+      "assets/products/shawls/product-09-03.png",
+      "assets/products/shawls/product-09-04.png"
+    ],
+    "colors": [
+      "#e7dfcc"
+    ],
+    "material": "Fine wool",
+    "desc": "Set off a soft, natural look with this ivory fine wool stole, featuring a subtle textured surface and a row of charming elephant motifs in pastel coral, dusty pink, teal and muted blue. The understated cream base lets the colourful motif band stand out beautifully. A versatile accent for relaxed occasions, thoughtful gifting and elegant everyday layering.",
+    "story": {
+      "material": "Fine wool",
+      "craft": "Listed as embroidery; confirm whether motifs are embroidered, woven, printed, or a combination before making a definitive claim.",
+      "tradition": "Elephant motif design; no specific regional origin has been confirmed.",
+      "detail": "Natural ivory base, textured surface and pastel elephant motifs arranged along the lower portion.",
+      "finished": "Confirm edge finishing and any fringe details from the physical product.",
+      "size": "30 × 82 inches, as listed in supplied row",
+      "colour": "Ivory / natural cream with pastel coral, dusty pink, teal and muted blue elephant motifs",
+      "design": "Textured ivory body with a row of large colourful elephant motifs near the lower edge",
+      "finish": "Soft natural-looking edges; exact finishing to be confirmed from the physical product"
+    },
+    "sku": "SH1043A — repeated from previous design; verify variant/SKU structure",
+    "barcode": "8904544700667 — repeated from previous design; verify whether shared or unique",
+    "size": "30 × 82 inches, as listed in supplied row",
+    "colour": "Ivory / natural cream with pastel coral, dusty pink, teal and muted blue elephant motifs",
+    "design": "Textured ivory body with a row of large colourful elephant motifs near the lower edge",
+    "finish": "Soft natural-looking edges; exact finishing to be confirmed from the physical product",
+    "hsn": "62141020",
+    "gst": "5% — confirm against Excel column headings"
+  },
+  {
+    "id": "FC-SHAWL-10",
+    "cat": "shawls",
+    "name": "Beige Checked Fine Wool Stole",
+    "price": 3935,
+    "images": [
+      "assets/products/shawls/product-10-01.png",
+      "assets/products/shawls/product-10-02.png",
+      "assets/products/shawls/product-10-03.png",
+      "assets/products/shawls/product-10-04.png"
+    ],
+    "colors": [
+      "#e7dfcc"
+    ],
+    "material": "Fine wool, according to the supplied inventory row",
+    "desc": "Understated and versatile, this beige checked fine wool stole features a tonal grid in natural ivory, beige and taupe. Its softly textured appearance and calm neutral palette make it an easy layer for workwear, travel and everyday styling. Pair it with warm neutrals or deeper colours for a polished, effortless look.",
+    "story": {
+      "material": "Fine wool, according to the supplied inventory row",
+      "craft": "The specification graphic says woven fabric and checked pattern, while the inventory description says embroidery. Verify the physical product and Excel record before publishing the technique.",
+      "tradition": "",
+      "detail": "Tonal beige-and-ivory checks across the length, with a subtle woven texture.",
+      "finished": "Confirm edge finish and exact dimensions against the physical product.",
+      "size": "30 × 82 inches, according to the supplied inventory row",
+      "colour": "Natural beige, ivory and taupe",
+      "design": "Subtle checked / windowpane pattern with a soft, tonal grid",
+      "finish": "Lightweight-looking fabric with softly uneven ends in the photos; confirm exact finish from the physical product"
+    },
+    "sku": "SH1043A — repeated from previous row; verify for this design",
+    "barcode": "8904544700667 — repeated from previous row; verify for this design",
+    "size": "30 × 82 inches, according to the supplied inventory row",
+    "colour": "Natural beige, ivory and taupe",
+    "design": "Subtle checked / windowpane pattern with a soft, tonal grid",
+    "finish": "Lightweight-looking fabric with softly uneven ends in the photos; confirm exact finish from the physical product",
+    "hsn": "62141020",
+    "gst": "5% — confirm against Excel column headings"
+  },
+  {
+    "id": "FC-SHAWL-11",
+    "cat": "shawls",
+    "name": "Beige Fine Wool Stole with Multicolour Elephant Motifs",
+    "price": 3935,
+    "images": [
+      "assets/products/shawls/product-11-01.png",
+      "assets/products/shawls/product-11-02.png",
+      "assets/products/shawls/product-11-03.png",
+      "assets/products/shawls/product-11-04.png"
+    ],
+    "colors": [
+      "#b8a78b"
+    ],
+    "material": "Fine wool",
+    "desc": "Warm champagne-beige tones give this fine wool stole a soft, sophisticated look, complemented by rows of elephant motifs in muted coral, dusty pink, lavender, teal-blue and sage green. A delicate tonal texture adds depth to the natural-looking base, while the colourful elephant border brings a distinctive heritage-inspired accent. Style it over occasion wear or add an elegant touch to everyday layering.",
+    "story": {
+      "material": "Fine wool",
+      "craft": "The inventory says embroidery, but the precise construction should be confirmed from the physical item before making a definitive technique claim.",
+      "tradition": "",
+      "detail": "Champagne-beige ground, subtle ornamental texture and multicolour elephant rows along the lower portion.",
+      "finished": "Confirm edge finishing and exact dimensions against the physical product.",
+      "size": "30 × 82 inches, as listed in supplied inventory row",
+      "colour": "Warm beige / champagne with muted coral, dusty pink, teal-blue, lavender and sage-green elephant motifs",
+      "design": "Subtle tonal ornamental texture across the body with rows of colourful elephant motifs near the lower portion",
+      "finish": "Soft, light-looking drape with natural-looking edges; confirm exact finishing details from the physical product"
+    },
+    "sku": "SH1043A — repeated from supplied row; verify variant/SKU structure",
+    "barcode": "8904544700667 — repeated from supplied row; verify whether shared or unique",
+    "size": "30 × 82 inches, as listed in supplied inventory row",
+    "colour": "Warm beige / champagne with muted coral, dusty pink, teal-blue, lavender and sage-green elephant motifs",
+    "design": "Subtle tonal ornamental texture across the body with rows of colourful elephant motifs near the lower portion",
+    "finish": "Soft, light-looking drape with natural-looking edges; confirm exact finishing details from the physical product",
+    "hsn": "62141020",
+    "gst": "5% — confirm against Excel column headings"
+  },
+  {
+    "id": "FC-SHAWL-12",
+    "cat": "shawls",
+    "name": "Teal and Beige Fine Wool Stole with Ornamental Motif Border",
+    "price": 3935,
+    "images": [
+      "assets/products/shawls/product-12-01.png",
+      "assets/products/shawls/product-12-02.png",
+      "assets/products/shawls/product-12-03.png",
+      "assets/products/shawls/product-12-04.png"
+    ],
+    "colors": [
+      "#b8a78b"
+    ],
+    "material": "Fine wool",
+    "desc": "A rich blend of muted teal and warm beige gives this fine wool stole a distinctive, heritage-inspired look. Its softly textured surface is complemented by a broad ornamental border featuring repeating teal motifs and intricate geometric detailing. Elegant and versatile, it can be layered over occasion wear or styled as a statement accent for everyday outfits.",
+    "story": {
+      "material": "Fine wool",
+      "craft": "Listed as embroidery; confirm the actual construction method from the physical item before making a definitive claim.",
+      "tradition": "",
+      "detail": "Muted teal and beige palette, horizontal textured pattern and repeated motif band.",
+      "finished": "Confirm edge finishing and dimensions against the physical product.",
+      "size": "30 × 82 inches",
+      "colour": "Muted teal / blue-green and beige with darker teal ornamental motifs",
+      "design": "Textured horizontal tonal pattern with a broad decorative band of repeating ornamental motifs and geometric borders",
+      "finish": "Decorative end border; edge finish should be checked against the physical product"
+    },
+    "sku": "SH1043A — repeated from supplied row; verify variant/SKU structure",
+    "barcode": "8904544700667 — repeated from supplied row; verify whether shared or unique",
+    "size": "30 × 82 inches",
+    "colour": "Muted teal / blue-green and beige with darker teal ornamental motifs",
+    "design": "Textured horizontal tonal pattern with a broad decorative band of repeating ornamental motifs and geometric borders",
+    "finish": "Decorative end border; edge finish should be checked against the physical product",
+    "hsn": "62141020",
+    "gst": "5% — confirm against Excel column headings"
+  },
+  {
+    "id": "FC-SHAWL-13",
+    "cat": "shawls",
+    "name": "Ivory Fine Wool Stole with Multicolour Floral Border and Striped Fringe",
+    "price": 3935,
+    "images": [
+      "assets/products/shawls/product-13-01.png",
+      "assets/products/shawls/product-13-02.png",
+      "assets/products/shawls/product-13-03.png",
+      "assets/products/shawls/product-13-04.png"
+    ],
+    "colors": [
+      "#e7dfcc"
+    ],
+    "material": "Fine wool",
+    "desc": "Elegant ivory tones meet expressive colour in this fine wool stole, finished with a richly detailed floral border in turquoise, coral, pink, magenta and orange. A softly textured body keeps the look refined, while the multicolour striped fringe adds a playful finishing touch. Style it with festive outfits or use it to bring a vibrant accent to a neutral ensemble.",
+    "story": {
+      "material": "Fine wool",
+      "craft": "Listed as embroidery; confirm whether the floral border is embroidered, woven, printed, or a combination before making a definitive claim.",
+      "tradition": "",
+      "detail": "Ivory textured body, multicolour floral band and contrasting stripe fringe.",
+      "finished": "Decorative end border and coloured fringe visible in the photos.",
+      "size": "30 × 82 inches",
+      "colour": "Ivory / cream with turquoise, coral, pink, magenta, orange and muted blue detailing",
+      "design": "Textured ivory body with an ornate multicolour floral border and alternating coloured stripe fringe",
+      "finish": "Decorative border with multicolour fringe at the ends"
+    },
+    "sku": "SH1043A — repeated from supplied row; verify variant/SKU structure",
+    "barcode": "8904544700667 — repeated from supplied row; verify whether shared or unique",
+    "size": "30 × 82 inches",
+    "colour": "Ivory / cream with turquoise, coral, pink, magenta, orange and muted blue detailing",
+    "design": "Textured ivory body with an ornate multicolour floral border and alternating coloured stripe fringe",
+    "finish": "Decorative border with multicolour fringe at the ends",
+    "hsn": "62141020",
+    "gst": "5% — confirm against Excel column headings"
+  },
+  {
+    "id": "FC-SHAWL-14",
+    "cat": "shawls",
+    "name": "Solid Colour Fine Wool Shawl",
+    "price": 3615,
+    "images": [
+      "assets/products/shawls/product-14-01.png",
+      "assets/products/shawls/product-14-02.png",
+      "assets/products/shawls/product-14-03.png",
+      "assets/products/shawls/product-14-04.png",
+      "assets/products/shawls/product-14-05.png"
+    ],
+    "colors": [
+      "#9ccbd0"
+    ],
+    "material": "Fine wool",
+    "desc": "A refined everyday essential, this solid-colour fine wool shawl comes in a soft pale aqua shade with a subtle woven texture and a clean, understated finish. Its versatile design layers easily over everyday outfits, office wear and occasion looks. The supplied colour-range image shows additional shades; available colours and sizes should be confirmed before listing each variant.",
+    "story": {
+      "material": "Fine wool",
+      "craft": "Embroidery, as stated in the supplied inventory row and specification image",
+      "tradition": "",
+      "detail": "Plain solid-colour body with a subtle woven texture",
+      "finished": "Lightweight drape with fringe at both ends",
+      "size": "30 × 82 inches, as supplied",
+      "colour": "Pale aqua / light blue",
+      "design": "Plain solid-colour body with a subtle woven texture",
+      "finish": "Simple plain finish; edge finish should be confirmed against the physical product"
+    },
+    "sku": "SH1045A",
+    "barcode": "8904544700681",
+    "size": "30 × 82 inches, as supplied",
+    "colour": "Pale aqua / light blue",
+    "design": "Plain solid-colour body with a subtle woven texture",
+    "finish": "Simple plain finish; edge finish should be confirmed against the physical product",
+    "hsn": "62141020",
+    "gst": "5%, as supplied; confirm against Excel headings"
+  },
+  {
+    "id": "FC-SHAWL-15",
+    "cat": "shawls",
+    "name": "Mustard Yellow Viscose Stole with White Floral Embroidery",
+    "price": 1325,
+    "images": [
+      "assets/products/shawls/product-15-01.png",
+      "assets/products/shawls/product-15-02.png",
+      "assets/products/shawls/product-15-03.png",
+      "assets/products/shawls/product-15-04.png"
+    ],
+    "colors": [
+      "#e7dfcc"
+    ],
+    "material": "Viscose",
+    "desc": "Bring a warm pop of colour to your wardrobe with this mustard-yellow viscose stole. Delicate ivory floral embroidery, diagonal detailing and ornate borders create a refined heritage-inspired look, while the lightweight drape and soft fringe make it easy to style for festive occasions or everyday elegance.",
+    "story": {
+      "material": "Viscose",
+      "craft": "Embroidery, according to the supplied inventory row and specification image",
+      "tradition": "",
+      "detail": "Diagonal decorative lines, floral motifs and ornate borders",
+      "finished": "Tassels / fringe at the ends",
+      "size": "30 × 82 inches, as supplied",
+      "colour": "Mustard / golden yellow with ivory-white embroidery",
+      "design": "Diagonal decorative lines, floral motifs and ornate borders",
+      "finish": "Lightweight drape with fringe at both ends"
+    },
+    "sku": "SH1046A",
+    "barcode": "8904544700698",
+    "size": "30 × 82 inches, as supplied",
+    "colour": "Mustard / golden yellow with ivory-white embroidery",
+    "design": "Diagonal decorative lines, floral motifs and ornate borders",
+    "finish": "Lightweight drape with fringe at both ends",
+    "hsn": "62141020",
+    "gst": "5%, as supplied; confirm against Excel column headings"
+  },
+  {
+    "id": "FC-SHAWL-16",
+    "cat": "shawls",
+    "name": "Dusty Rose Viscose Stole with Ivory Floral Embroidery",
+    "price": 1325,
+    "images": [
+      "assets/products/shawls/product-16-01.png",
+      "assets/products/shawls/product-16-02.png",
+      "assets/products/shawls/product-16-03.png"
+    ],
+    "colors": [
+      "#e7dfcc"
+    ],
+    "material": "Viscose",
+    "desc": "Soft dusty-rose tones meet delicate ivory floral embroidery in this elegant viscose stole. Intricate all-over ornamental detailing is balanced by a clean solid-colour end panel, while small floral accents add a gentle touch of colour. Finished with fine tassels, it brings a graceful, heritage-inspired finish to festive outfits and everyday styling.",
+    "story": {
+      "material": "Viscose",
+      "craft": "Inventory row says embroidery; the supplied visuals appear to show a woven/printed geometric design. Verify the technique before publishing.",
+      "tradition": "",
+      "detail": "Dense ornamental floral pattern, decorative borders, scattered floral accents and a solid dusty-rose end panel",
+      "finished": "Fringed edges",
+      "size": "30 × 82 inches",
+      "colour": "Dusty rose / peach pink with ivory-white embroidery and small multicolour floral accents",
+      "design": "Dense ornamental floral pattern, decorative borders, scattered floral accents and a solid dusty-rose end panel",
+      "finish": "Tassels / fringe at the ends"
+    },
+    "sku": "SH1046A — repeated from the previous product row; verify whether this is a colour variant",
+    "barcode": "8904544700698 — repeated from the previous product row; verify variant/barcode mapping",
+    "size": "30 × 82 inches",
+    "colour": "Dusty rose / peach pink with ivory-white embroidery and small multicolour floral accents",
+    "design": "Dense ornamental floral pattern, decorative borders, scattered floral accents and a solid dusty-rose end panel",
+    "finish": "Tassels / fringe at the ends",
+    "hsn": "62141020",
+    "gst": "5%, as supplied; verify against the Excel column headings"
+  },
+  {
+    "id": "FC-SHAWL-17",
+    "cat": "shawls",
+    "name": "Sage and Mustard Geometric Viscose Stole",
+    "price": 1365,
+    "images": [
+      "assets/products/shawls/product-17-01.png",
+      "assets/products/shawls/product-17-02.png",
+      "assets/products/shawls/product-17-03.png",
+      "assets/products/shawls/product-17-04.png"
+    ],
+    "colors": [
+      "#e7dfcc"
+    ],
+    "material": "Viscose",
+    "desc": "Bring a fresh touch of colour to everyday styling with this sage-green and mustard viscose stole. Its repeating geometric pattern is balanced by a contrasting charcoal ornamental border, while the soft ivory accents keep the palette versatile. Finished with delicate fringe, it offers an easy drape for both casual and occasion wear.",
+    "story": {
+      "material": "Viscose",
+      "craft": "The supplied specification image says woven design. The inventory row says embroidery; verify the correct technique in Excel.",
+      "tradition": "",
+      "detail": "Repeating diagonal geometric pattern with a contrasting ornamental border",
+      "finished": "Fringed ends",
+      "size": "30 × 82 inches",
+      "colour": "Sage green, mustard yellow, ivory and charcoal-black border",
+      "design": "Repeating diagonal geometric pattern with a contrasting ornamental border",
+      "finish": "Fringed edges"
+    },
+    "sku": "SH1047A",
+    "barcode": "8904544700704",
+    "size": "30 × 82 inches",
+    "colour": "Sage green, mustard yellow, ivory and charcoal-black border",
+    "design": "Repeating diagonal geometric pattern with a contrasting ornamental border",
+    "finish": "Fringed edges",
+    "hsn": "62141020",
+    "gst": "5%, as supplied; verify against Excel column headings"
+  },
+  {
+    "id": "FC-SHAWL-18",
+    "cat": "shawls",
+    "name": "Ivory Multicolour Motif Viscose Stole",
+    "price": 1365,
+    "images": [
+      "assets/products/shawls/product-18-01.png",
+      "assets/products/shawls/product-18-02.png",
+      "assets/products/shawls/product-18-03.png",
+      "assets/products/shawls/product-18-04.png"
+    ],
+    "colors": [
+      "#e7dfcc"
+    ],
+    "material": "Viscose",
+    "desc": "Light and versatile, this ivory viscose stole features a playful repeat of rust, terracotta, mustard, and charcoal motifs. The subtle diagonal arrangement adds movement while keeping the overall look easy to style. Finished with delicate fringe, it brings a relaxed, contemporary accent to everyday and occasion wear.",
+    "story": {
+      "material": "Viscose",
+      "craft": "Printed design, as shown in the specification graphic. Inventory description includes “Embriodery”; verify against the Excel headers/product master.",
+      "tradition": "",
+      "detail": "Small repeated abstract motifs arranged diagonally across the fabric",
+      "finished": "Decorative tassels at the ends",
+      "size": "30 × 82 inches",
+      "colour": "Ivory base with rust, terracotta, mustard, and charcoal motifs",
+      "design": "Small repeated abstract motifs arranged diagonally across the fabric",
+      "finish": "Fringed ends"
+    },
+    "sku": "SH1047A — same as the previous product row; verify whether this is a colour/design variant",
+    "barcode": "8904544700704 — same as the previous product row; verify variant/barcode mapping",
+    "size": "30 × 82 inches",
+    "colour": "Ivory base with rust, terracotta, mustard, and charcoal motifs",
+    "design": "Small repeated abstract motifs arranged diagonally across the fabric",
+    "finish": "Fringed ends",
+    "hsn": "62141020",
+    "gst": "5%, as supplied; verify against Excel column headings"
+  },
+  {
+    "id": "FC-SHAWL-19",
+    "cat": "shawls",
+    "name": "Maroon Paisley-Print Viscose Stole",
+    "price": 1485,
+    "images": [
+      "assets/products/shawls/product-19-01.png",
+      "assets/products/shawls/product-19-02.png",
+      "assets/products/shawls/product-19-03.png",
+      "assets/products/shawls/product-19-04.png"
+    ],
+    "colors": [
+      "#e7dfcc"
+    ],
+    "material": "Viscose",
+    "desc": "Rich maroon tones set the stage for an intricate paisley-inspired print, accented with ivory, muted blue and warm rust details. An ornate border frames the design, while decorative tassels complete the stole with a graceful finish. Lightweight viscose and an easy drape make it a versatile accent for festive looks, evening wear and everyday styling.",
+    "story": {
+      "material": "Viscose",
+      "craft": "Embroidery, as stated in the supplied inventory row; visual images alone do not verify the technique",
+      "tradition": "",
+      "detail": "All-over paisley-inspired motifs with an ornamental border",
+      "finished": "Decorative tassels at the ends",
+      "size": "30 × 82 inches",
+      "colour": "Maroon / burgundy with ivory, muted blue and warm rust accents",
+      "design": "All-over paisley-inspired motifs with an ornamental border",
+      "finish": "Decorative tassels at the ends"
+    },
+    "sku": "SH1048A",
+    "barcode": "8904544700711",
+    "size": "30 × 82 inches",
+    "colour": "Maroon / burgundy with ivory, muted blue and warm rust accents",
+    "design": "All-over paisley-inspired motifs with an ornamental border",
+    "finish": "Decorative tassels at the ends",
+    "hsn": "62141020",
+    "gst": "5%, as supplied; verify against Excel column headings"
+  },
+  {
+    "id": "FC-SHAWL-20",
+    "cat": "shawls",
+    "name": "Black & Ivory Floral-Border Viscose Stole",
+    "price": 1485,
+    "images": [
+      "assets/products/shawls/product-20-01.png",
+      "assets/products/shawls/product-20-02.png",
+      "assets/products/shawls/product-20-03.png"
+    ],
+    "colors": [
+      "#e7dfcc"
+    ],
+    "material": "Viscose",
+    "desc": "A timeless black base is paired with delicate ivory floral motifs and a richly detailed paisley-inspired border. The contrasting palette brings definition to the pattern, while two-tone tassels finish the stole with a refined touch. Lightweight viscose and an easy drape make it a versatile layer for both traditional and contemporary looks.",
+    "story": {
+      "material": "Viscose",
+      "craft": "Embroidery, as stated in the supplied inventory row; visual images alone do not verify the technique",
+      "tradition": "",
+      "detail": "Dense small floral repeat with a broad paisley-inspired ornamental border",
+      "finished": "Decorative tassels at the ends",
+      "size": "30 × 82 inches",
+      "colour": "Black with ivory / beige motifs and black-and-ivory tassels",
+      "design": "Dense small floral repeat with a broad paisley-inspired ornamental border",
+      "finish": "Decorative tassels at the ends"
+    },
+    "sku": "SH1040A — verify because this SKU was used for earlier, differently coloured products",
+    "barcode": "8904544700636 — verify because this barcode was used in earlier product rows",
+    "size": "30 × 82 inches",
+    "colour": "Black with ivory / beige motifs and black-and-ivory tassels",
+    "design": "Dense small floral repeat with a broad paisley-inspired ornamental border",
+    "finish": "Decorative tassels at the ends",
+    "hsn": "62141020",
+    "gst": "5%, as supplied; verify against Excel column headings"
+  }
+]
